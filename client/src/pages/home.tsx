@@ -14,7 +14,6 @@ import { contactFormSchema, type ContactFormData } from "@shared/schema";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
-import heroImage from "@assets/stock_images/dark_technology_abst_1ac0fdb9.jpg";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
@@ -63,13 +62,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-20 pb-32 overflow-hidden">
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroImage})` }}
-        data-testid="img-hero-background"
-      />
-      <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/70 to-background" />
+    <section className="relative min-h-screen flex items-center justify-center pt-20 pb-32 overflow-hidden bg-background">
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-primary/10 rounded-full blur-3xl opacity-30" />
       
       <div className="relative max-w-7xl mx-auto px-6 text-center">
@@ -86,7 +79,7 @@ function Hero() {
           
           <motion.h1 
             variants={fadeInUp}
-            className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] text-white"
+            className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[1.05] text-foreground"
             data-testid="text-hero-headline"
           >
             Structural Integrity.
@@ -96,7 +89,7 @@ function Hero() {
           
           <motion.p 
             variants={fadeInUp}
-            className="max-w-2xl mx-auto text-lg md:text-xl text-gray-300 leading-relaxed"
+            className="max-w-2xl mx-auto text-lg md:text-xl text-muted-foreground font-medium leading-relaxed"
             data-testid="text-hero-subheadline"
           >
             Since 2014, Branderex has engineered high-performance digital ecosystems that satisfy both search engines and human users.
@@ -109,7 +102,7 @@ function Hero() {
                 <ArrowRight className="ml-2 w-4 h-4" />
               </a>
             </Button>
-            <Button size="lg" variant="outline" className="min-w-[180px] backdrop-blur-md bg-background/20 border-white/20 text-white hover:bg-background/40" asChild data-testid="button-hero-learn">
+            <Button size="lg" variant="outline" className="min-w-[180px]" asChild data-testid="button-hero-learn">
               <a href="#services">Learn More</a>
             </Button>
           </motion.div>
@@ -151,7 +144,7 @@ function Services() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-4" data-testid="text-services-title">
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-services-title">
             Our Services
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
@@ -211,7 +204,7 @@ function Philosophy() {
               <Shield className="w-4 h-4 text-primary" />
               Our Philosophy
             </div>
-            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15]" data-testid="text-philosophy-title">
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15]" data-testid="text-philosophy-title">
               Functionality and Clarity.<br />
               <span className="text-muted-foreground">Built for Algorithms,</span><br />
               Designed for People.
@@ -364,7 +357,7 @@ function ContactForm() {
               <Megaphone className="w-4 h-4 text-primary" />
               Project Inquiry
             </div>
-            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight" data-testid="text-contact-title">
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight" data-testid="text-contact-title">
               Let's Build Something<br />
               <span className="text-primary">Exceptional</span>
             </h2>
