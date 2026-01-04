@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, MessageCircle, Award, Clock, Handshake } from "lucide-react";
+import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, MessageCircle, Award, Clock, Handshake, Trophy, Star, Medal } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -370,6 +370,38 @@ function GuaranteeSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-12"
+        >
+          <h3 className="font-display text-xl font-bold text-center mb-6">Awards & Recognition</h3>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-0">
+              <Trophy className="w-6 h-6 text-yellow-500 mx-auto mb-2" />
+              <h4 className="font-bold text-xs mb-1">Best Digital Agency</h4>
+              <p className="text-xs text-muted-foreground">Web Excellence 2024</p>
+            </Card>
+            <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-1">
+              <Star className="w-6 h-6 text-yellow-500 mx-auto mb-2" />
+              <h4 className="font-bold text-xs mb-1">Top Rated Agency</h4>
+              <p className="text-xs text-muted-foreground">Clutch 2023</p>
+            </Card>
+            <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-2">
+              <Medal className="w-6 h-6 text-yellow-500 mx-auto mb-2" />
+              <h4 className="font-bold text-xs mb-1">Excellence in UX</h4>
+              <p className="text-xs text-muted-foreground">Design Awards 2023</p>
+            </Card>
+            <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-3">
+              <Award className="w-6 h-6 text-yellow-500 mx-auto mb-2" />
+              <h4 className="font-bold text-xs mb-1">Innovation Leader</h4>
+              <p className="text-xs text-muted-foreground">Tech Summit 2022</p>
+            </Card>
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.4 }}
           className="mt-8 text-center"
         >
           <Button variant="outline" asChild data-testid="button-learn-guarantee">
