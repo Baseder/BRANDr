@@ -42,8 +42,8 @@ function Header() {
           Branderex
         </a>
         <div className="hidden md:flex items-center gap-8">
-          <a href="#ecosystem" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-ecosystem">
-            Ecosystem
+          <a href="#services" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-services">
+            Services
           </a>
           <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-philosophy">
             Philosophy
@@ -109,7 +109,7 @@ function Hero() {
               </a>
             </Button>
             <Button size="lg" variant="outline" className="min-w-[180px] backdrop-blur-md bg-background/20 border-white/20 text-white hover:bg-background/40" asChild data-testid="button-hero-learn">
-              <a href="#ecosystem">Learn More</a>
+              <a href="#services">Learn More</a>
             </Button>
           </motion.div>
         </motion.div>
@@ -118,7 +118,7 @@ function Hero() {
   );
 }
 
-function Ecosystem() {
+function Services() {
   const pillars = [
     {
       icon: Code2,
@@ -141,7 +141,7 @@ function Ecosystem() {
   ];
 
   return (
-    <section id="ecosystem" className="py-32 bg-card/30">
+    <section id="services" className="py-32 bg-card/30">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -150,8 +150,8 @@ function Ecosystem() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-4" data-testid="text-ecosystem-title">
-            The Branderex Ecosystem
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-4" data-testid="text-services-title">
+            Our Services
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Three pillars of digital excellence, working in harmony to deliver exceptional results.
@@ -505,8 +505,8 @@ function Footer() {
             <span className="text-muted-foreground text-sm">• Powering Digital Excellence Since 2014</span>
           </div>
           <div className="flex items-center gap-6">
-            <a href="#ecosystem" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              Ecosystem
+            <a href="#services" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Services
             </a>
             <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Philosophy
@@ -532,7 +532,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <Ecosystem />
+        <Services />
         <Philosophy />
         <TrustBar />
         <ContactForm />
