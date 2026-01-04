@@ -1,0 +1,543 @@
+import { motion } from "framer-motion";
+import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Label } from "@/components/ui/label";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
+import { contactFormSchema, type ContactFormData } from "@shared/schema";
+import { useMutation } from "@tanstack/react-query";
+import { apiRequest } from "@/lib/queryClient";
+import { useToast } from "@/hooks/use-toast";
+import heroImage from "@assets/stock_images/dark_technology_abst_1ac0fdb9.jpg";
+
+const fadeInUp = {
+  initial: { opacity: 0, y: 30 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] }
+};
+
+const stagger = {
+  animate: {
+    transition: {
+      staggerChildren: 0.1
+    }
+  }
+};
+
+function Header() {
+  return (
+    <motion.header 
+      initial={{ opacity: 0, y: -20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="fixed top-0 left-0 right-0 z-50 border-b border-border/40 bg-background/80 backdrop-blur-xl"
+    >
+      <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+        <a href="#" className="font-display text-xl font-bold tracking-tight" data-testid="link-logo">
+          Branderex
+        </a>
+        <div className="hidden md:flex items-center gap-8">
+          <a href="#ecosystem" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-ecosystem">
+            Ecosystem
+          </a>
+          <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-philosophy">
+            Philosophy
+          </a>
+          <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-contact">
+            Contact
+          </a>
+        </div>
+        <Button size="sm" asChild data-testid="button-get-started">
+          <a href="#contact">Get Started</a>
+        </Button>
+      </nav>
+    </motion.header>
+  );
+}
+
+function Hero() {
+  return (
+    <section className="relative min-h-screen flex items-center justify-center pt-20 pb-32 overflow-hidden">
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: `url(${heroImage})` }}
+        data-testid="img-hero-background"
+      />
+      <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/70 to-background" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-primary/10 rounded-full blur-3xl opacity-30" />
+      
+      <div className="relative max-w-7xl mx-auto px-6 text-center">
+        <motion.div
+          initial="initial"
+          animate="animate"
+          variants={stagger}
+          className="space-y-8"
+        >
+          <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card/80 backdrop-blur-md border border-border text-sm text-muted-foreground" data-testid="badge-established">
+            <Zap className="w-4 h-4 text-primary" />
+            Powering Digital Excellence Since 2014
+          </motion.div>
+          
+          <motion.h1 
+            variants={fadeInUp}
+            className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] text-white"
+            data-testid="text-hero-headline"
+          >
+            Structural Integrity.
+            <br />
+            <span className="text-primary">Algorithmic Performance.</span>
+          </motion.h1>
+          
+          <motion.p 
+            variants={fadeInUp}
+            className="max-w-2xl mx-auto text-lg md:text-xl text-gray-300 leading-relaxed"
+            data-testid="text-hero-subheadline"
+          >
+            Since 2014, Branderex has engineered high-performance digital ecosystems that satisfy both search engines and human users.
+          </motion.p>
+          
+          <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Button size="lg" className="min-w-[180px] backdrop-blur-md" asChild data-testid="button-hero-start">
+              <a href="#contact">
+                Start a Project
+                <ArrowRight className="ml-2 w-4 h-4" />
+              </a>
+            </Button>
+            <Button size="lg" variant="outline" className="min-w-[180px] backdrop-blur-md bg-background/20 border-white/20 text-white hover:bg-background/40" asChild data-testid="button-hero-learn">
+              <a href="#ecosystem">Learn More</a>
+            </Button>
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function Ecosystem() {
+  const pillars = [
+    {
+      icon: Code2,
+      title: "Development",
+      description: "Custom-engineered solutions built with modern frameworks and best practices. Clean architecture that scales with your business.",
+      features: ["Modern Tech Stack", "Scalable Architecture", "Performance Optimized"]
+    },
+    {
+      icon: Server,
+      title: "Hosting",
+      description: "Enterprise-grade infrastructure with 99.99% uptime. Secure, fast, and reliable hosting solutions for any scale.",
+      features: ["99.99% Uptime", "Global CDN", "Auto-scaling"]
+    },
+    {
+      icon: Megaphone,
+      title: "Promotion",
+      description: "Native promotion through semantic hierarchy and keyword-driven architecture. Organic growth that compounds.",
+      features: ["SEO Optimization", "Semantic Structure", "Content Strategy"]
+    }
+  ];
+
+  return (
+    <section id="ecosystem" className="py-32 bg-card/30">
+      <div className="max-w-7xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-4" data-testid="text-ecosystem-title">
+            The Branderex Ecosystem
+          </h2>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            Three pillars of digital excellence, working in harmony to deliver exceptional results.
+          </p>
+        </motion.div>
+
+        <motion.div 
+          initial="initial"
+          whileInView="animate"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={stagger}
+          className="grid md:grid-cols-3 gap-6"
+        >
+          {pillars.map((pillar, index) => (
+            <motion.div key={pillar.title} variants={fadeInUp}>
+              <Card className="p-8 h-full bg-card border-border hover-elevate transition-all duration-300" data-testid={`card-pillar-${index}`}>
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
+                  <pillar.icon className="w-6 h-6 text-primary" />
+                </div>
+                <h3 className="font-display text-xl font-semibold mb-3" data-testid={`text-pillar-title-${index}`}>
+                  {pillar.title}
+                </h3>
+                <p className="text-muted-foreground mb-6 leading-relaxed">
+                  {pillar.description}
+                </p>
+                <ul className="space-y-3">
+                  {pillar.features.map((feature, featureIndex) => (
+                    <li key={feature} className="flex items-center gap-3 text-sm" data-testid={`feature-${pillar.title.toLowerCase()}-${featureIndex}`}>
+                      <CheckCircle2 className="w-4 h-4 text-primary flex-shrink-0" />
+                      <span className="text-muted-foreground">{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </Card>
+            </motion.div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function Philosophy() {
+  return (
+    <section id="philosophy" className="py-32">
+      <div className="max-w-7xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.6 }}
+          className="grid lg:grid-cols-2 gap-16 items-center"
+        >
+          <div className="space-y-8">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border text-sm text-muted-foreground">
+              <Shield className="w-4 h-4 text-primary" />
+              Our Philosophy
+            </div>
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.15]" data-testid="text-philosophy-title">
+              Functionality and Clarity.<br />
+              <span className="text-muted-foreground">Built for Algorithms,</span><br />
+              Designed for People.
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-philosophy-description">
+              Our priorities: Functionality and Clarity. We care about algorithms! For native promotion, we believe structural integrity and keyword placement are paramount. We balance this with "Information Comfort"—ensuring your clients understand your value and convert at high speed.
+            </p>
+            <div className="flex flex-wrap items-center gap-4">
+              <Button asChild data-testid="button-philosophy-cta">
+                <a href="#contact">
+                  Discuss Your Project
+                  <ArrowRight className="ml-2 w-4 h-4" />
+                </a>
+              </Button>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 gap-4">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+            >
+              <Card className="p-6 bg-card border-border" data-testid="card-philosophy-stat-1">
+                <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">10+</div>
+                <p className="text-sm text-muted-foreground">Years of Excellence</p>
+              </Card>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+            >
+              <Card className="p-6 bg-card border-border" data-testid="card-philosophy-stat-2">
+                <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">100%</div>
+                <p className="text-sm text-muted-foreground">Client Satisfaction</p>
+              </Card>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+            >
+              <Card className="p-6 bg-card border-border" data-testid="card-philosophy-stat-3">
+                <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">500+</div>
+                <p className="text-sm text-muted-foreground">Projects Delivered</p>
+              </Card>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+            >
+              <Card className="p-6 bg-card border-border" data-testid="card-philosophy-stat-4">
+                <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">24/7</div>
+                <p className="text-sm text-muted-foreground">Support Available</p>
+              </Card>
+            </motion.div>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function TrustBar() {
+  const trustItems = [
+    { icon: Shield, text: "Established 2014" },
+    { icon: CheckCircle2, text: "100% Client Success Rate" },
+    { icon: TrendingUp, text: "Proven Track Record" },
+    { icon: Zap, text: "Fast Delivery" },
+  ];
+
+  return (
+    <section className="py-16 border-y border-border bg-card/50">
+      <div className="max-w-7xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="flex flex-wrap justify-center items-center gap-8 md:gap-16"
+        >
+          {trustItems.map((item, index) => (
+            <div key={item.text} className="flex items-center gap-3" data-testid={`trust-item-${index}`}>
+              <item.icon className="w-5 h-5 text-primary" />
+              <span className="text-sm md:text-base font-medium text-muted-foreground">{item.text}</span>
+            </div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function ContactForm() {
+  const { toast } = useToast();
+  
+  const form = useForm<ContactFormData>({
+    resolver: zodResolver(contactFormSchema),
+    defaultValues: {
+      name: "",
+      email: "",
+      projectType: undefined,
+      message: "",
+    },
+  });
+
+  const mutation = useMutation({
+    mutationFn: async (data: ContactFormData) => {
+      const response = await apiRequest("POST", "/api/contact", data);
+      return response.json();
+    },
+    onSuccess: () => {
+      toast({
+        title: "Message Sent",
+        description: "Thank you for your inquiry. We'll get back to you within 24 hours.",
+      });
+      form.reset();
+    },
+    onError: () => {
+      toast({
+        title: "Error",
+        description: "Something went wrong. Please try again.",
+        variant: "destructive",
+      });
+    },
+  });
+
+  const onSubmit = (data: ContactFormData) => {
+    mutation.mutate(data);
+  };
+
+  return (
+    <section id="contact" className="py-32 bg-card/30">
+      <div className="max-w-7xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.6 }}
+          className="grid lg:grid-cols-2 gap-16"
+        >
+          <div className="space-y-8">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-background border border-border text-sm text-muted-foreground">
+              <Megaphone className="w-4 h-4 text-primary" />
+              Project Inquiry
+            </div>
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight" data-testid="text-contact-title">
+              Let's Build Something<br />
+              <span className="text-primary">Exceptional</span>
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Ready to transform your digital presence? Share your project details and our team will craft a tailored solution for your business.
+            </p>
+            <div className="space-y-4">
+              <div className="flex items-center gap-3">
+                <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0" />
+                <span className="text-muted-foreground">Free consultation and project analysis</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0" />
+                <span className="text-muted-foreground">Response within 24 hours</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0" />
+                <span className="text-muted-foreground">No commitment required</span>
+              </div>
+            </div>
+          </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+          >
+            <Card className="p-8 bg-card border-border" data-testid="card-contact-form">
+              <Form {...form}>
+                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                  <FormField
+                    control={form.control}
+                    name="name"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Full Name</FormLabel>
+                        <FormControl>
+                          <Input 
+                            placeholder="John Smith" 
+                            {...field} 
+                            data-testid="input-name"
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <FormField
+                    control={form.control}
+                    name="email"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Email Address</FormLabel>
+                        <FormControl>
+                          <Input 
+                            type="email" 
+                            placeholder="john@company.com" 
+                            {...field} 
+                            data-testid="input-email"
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <FormField
+                    control={form.control}
+                    name="projectType"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Project Type</FormLabel>
+                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                          <FormControl>
+                            <SelectTrigger data-testid="select-project-type">
+                              <SelectValue placeholder="Select a service" />
+                            </SelectTrigger>
+                          </FormControl>
+                          <SelectContent>
+                            <SelectItem value="development" data-testid="option-development">Development</SelectItem>
+                            <SelectItem value="hosting" data-testid="option-hosting">Hosting</SelectItem>
+                            <SelectItem value="promotion" data-testid="option-promotion">Promotion</SelectItem>
+                            <SelectItem value="other" data-testid="option-other">Other</SelectItem>
+                          </SelectContent>
+                        </Select>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <FormField
+                    control={form.control}
+                    name="message"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Project Details</FormLabel>
+                        <FormControl>
+                          <Textarea 
+                            placeholder="Tell us about your project goals and requirements..."
+                            className="min-h-[120px] resize-none"
+                            {...field}
+                            data-testid="textarea-message"
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
+                  
+                  <Button 
+                    type="submit" 
+                    size="lg" 
+                    className="w-full"
+                    disabled={mutation.isPending}
+                    data-testid="button-submit"
+                  >
+                    {mutation.isPending ? "Sending..." : "Submit Inquiry"}
+                    {!mutation.isPending && <ArrowRight className="ml-2 w-4 h-4" />}
+                  </Button>
+                </form>
+              </Form>
+            </Card>
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function Footer() {
+  return (
+    <footer className="py-12 border-t border-border">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+          <div className="flex items-center gap-2">
+            <span className="font-display text-lg font-bold">Branderex</span>
+            <span className="text-muted-foreground text-sm">• Powering Digital Excellence Since 2014</span>
+          </div>
+          <div className="flex items-center gap-6">
+            <a href="#ecosystem" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Ecosystem
+            </a>
+            <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Philosophy
+            </a>
+            <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Contact
+            </a>
+          </div>
+        </div>
+        <div className="mt-8 pt-8 border-t border-border text-center">
+          <p className="text-sm text-muted-foreground" data-testid="text-copyright">
+            &copy; {new Date().getFullYear()} Branderex. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <Header />
+      <main>
+        <Hero />
+        <Ecosystem />
+        <Philosophy />
+        <TrustBar />
+        <ContactForm />
+      </main>
+      <Footer />
+    </div>
+  );
+}
