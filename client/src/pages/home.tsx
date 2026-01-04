@@ -14,6 +14,7 @@ import { contactFormSchema, type ContactFormData } from "@shared/schema";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
+import { Link } from "wouter";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
@@ -48,6 +49,9 @@ function Header() {
           <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-philosophy">
             Philosophy
           </a>
+          <Link href="/guarantee" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-guarantee">
+            Guarantee
+          </Link>
           <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-contact">
             Contact
           </a>
@@ -520,6 +524,9 @@ function Footer() {
             <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Philosophy
             </a>
+            <Link href="/guarantee" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Guarantee
+            </Link>
             <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Contact
             </a>
