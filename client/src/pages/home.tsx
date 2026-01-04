@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, MessageCircle } from "lucide-react";
+import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, MessageCircle, Award, Clock, Handshake } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -49,9 +49,9 @@ function Header() {
           <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-philosophy">
             Philosophy
           </a>
-          <Link href="/guarantee" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-guarantee">
+          <a href="#guarantee" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-guarantee">
             Guarantee
-          </Link>
+          </a>
           <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-contact">
             Contact
           </a>
@@ -66,7 +66,7 @@ function Header() {
 
 function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-20 pb-32 overflow-hidden bg-background">
+    <section className="relative min-h-screen flex items-center justify-center pt-20 pb-20 overflow-hidden bg-background">
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-primary/10 rounded-full blur-3xl opacity-30" />
       
       <div className="relative max-w-7xl mx-auto px-6 text-center">
@@ -139,7 +139,7 @@ function Services() {
   ];
 
   return (
-    <section id="services" className="py-32 bg-card/30">
+    <section id="services" className="py-20 bg-card/30">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -194,7 +194,7 @@ function Services() {
 
 function Philosophy() {
   return (
-    <section id="philosophy" className="py-32">
+    <section id="philosophy" className="py-20">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -287,7 +287,7 @@ function TrustBar() {
   ];
 
   return (
-    <section className="py-16 border-y border-border bg-card/50">
+    <section className="py-12 border-y border-border bg-card/50">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0 }}
@@ -302,6 +302,82 @@ function TrustBar() {
               <span className="text-sm md:text-base font-medium text-muted-foreground">{item.text}</span>
             </div>
           ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function GuaranteeSection() {
+  const guarantees = [
+    {
+      icon: Award,
+      title: "Quality Assurance",
+      description: "Rigorous quality checks. Polished, production-ready solutions."
+    },
+    {
+      icon: Clock,
+      title: "Working Until Satisfaction",
+      description: "We don't stop until you're fully satisfied. Revisions included."
+    },
+    {
+      icon: Handshake,
+      title: "Long-term Partnership",
+      description: "Ongoing support. We stand behind our work for the long haul."
+    }
+  ];
+
+  return (
+    <section id="guarantee" className="py-20">
+      <div className="max-w-7xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-guarantee-title">
+            The Branderex <span className="text-primary">Guarantee</span>
+          </h2>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            We work until you're satisfied. That's our promise since 2014.
+          </p>
+        </motion.div>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          {guarantees.map((item, index) => (
+            <motion.div
+              key={item.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+            >
+              <Card className="p-6 bg-card border-border h-full" data-testid={`card-guarantee-${index}`}>
+                <div className="p-3 rounded-md bg-primary/10 text-primary w-fit mb-4">
+                  <item.icon className="w-5 h-5" />
+                </div>
+                <h3 className="font-display text-lg font-bold mb-2">{item.title}</h3>
+                <p className="text-sm text-muted-foreground">{item.description}</p>
+              </Card>
+            </motion.div>
+          ))}
+        </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="mt-8 text-center"
+        >
+          <Button variant="outline" asChild data-testid="button-learn-guarantee">
+            <Link href="/guarantee">
+              Learn More About Our Guarantee
+              <ArrowRight className="ml-2 w-4 h-4" />
+            </Link>
+          </Button>
         </motion.div>
       </div>
     </section>
@@ -347,7 +423,7 @@ function ContactForm() {
   };
 
   return (
-    <section id="contact" className="py-32 bg-card/30">
+    <section id="contact" className="py-20 bg-card/30">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -524,9 +600,9 @@ function Footer() {
             <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Philosophy
             </a>
-            <Link href="/guarantee" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            <a href="#guarantee" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Guarantee
-            </Link>
+            </a>
             <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Contact
             </a>
@@ -551,6 +627,7 @@ export default function Home() {
         <Services />
         <Philosophy />
         <TrustBar />
+        <GuaranteeSection />
         <ContactForm />
       </main>
       <Footer />
