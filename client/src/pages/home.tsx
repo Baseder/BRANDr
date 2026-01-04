@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp } from "lucide-react";
+import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, MessageCircle } from "lucide-react";
+import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -383,6 +384,21 @@ function ContactForm() {
                 <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0" />
                 <span className="text-muted-foreground">No commitment required</span>
               </div>
+            </div>
+            
+            <div className="pt-4 border-t border-border">
+              <p className="text-sm text-muted-foreground mb-4">Or reach us directly via WhatsApp:</p>
+              <Button 
+                variant="outline" 
+                className="bg-[#25D366]/10 border-[#25D366]/30 text-[#25D366] hover:bg-[#25D366]/20"
+                asChild
+                data-testid="button-whatsapp"
+              >
+                <a href="https://wa.me/message/QDVIXXYUPWQRI1" target="_blank" rel="noopener noreferrer">
+                  <SiWhatsapp className="w-5 h-5 mr-2" />
+                  Chat on WhatsApp
+                </a>
+              </Button>
             </div>
           </div>
 
