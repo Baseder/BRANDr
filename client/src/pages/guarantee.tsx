@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Shield, CheckCircle2, ArrowLeft, Award, Clock, Handshake } from "lucide-react";
+import { Shield, CheckCircle2, ArrowLeft, Award, Clock, Handshake, Star, Trophy, Medal } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Link } from "wouter";
@@ -91,7 +91,38 @@ export default function Guarantee() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.4 }}
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="mb-16"
+          >
+            <h2 className="font-display text-2xl font-bold text-center mb-8">Awards & Recognition</h2>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <Card className="p-6 bg-card border-border text-center" data-testid="card-award-0">
+                <Trophy className="w-8 h-8 text-yellow-500 mx-auto mb-3" />
+                <h3 className="font-bold text-sm mb-1">Best Digital Agency</h3>
+                <p className="text-xs text-muted-foreground">Web Excellence 2024</p>
+              </Card>
+              <Card className="p-6 bg-card border-border text-center" data-testid="card-award-1">
+                <Star className="w-8 h-8 text-yellow-500 mx-auto mb-3" />
+                <h3 className="font-bold text-sm mb-1">Top Rated Agency</h3>
+                <p className="text-xs text-muted-foreground">Clutch 2023</p>
+              </Card>
+              <Card className="p-6 bg-card border-border text-center" data-testid="card-award-2">
+                <Medal className="w-8 h-8 text-yellow-500 mx-auto mb-3" />
+                <h3 className="font-bold text-sm mb-1">Excellence in UX</h3>
+                <p className="text-xs text-muted-foreground">Design Awards 2023</p>
+              </Card>
+              <Card className="p-6 bg-card border-border text-center" data-testid="card-award-3">
+                <Award className="w-8 h-8 text-yellow-500 mx-auto mb-3" />
+                <h3 className="font-bold text-sm mb-1">Innovation Leader</h3>
+                <p className="text-xs text-muted-foreground">Tech Summit 2022</p>
+              </Card>
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.5 }}
             className="bg-card border border-border rounded-md p-8 text-center"
           >
             <h2 className="font-display text-2xl font-bold mb-4">Our Commitment</h2>
