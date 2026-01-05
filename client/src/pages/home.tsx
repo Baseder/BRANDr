@@ -775,8 +775,8 @@ function SectionDivider() {
     <div className="py-4 border-y border-border/50 bg-card/20 overflow-hidden select-none pointer-events-none">
       <motion.div
         animate={{ x: ["0%", "-50%"] }}
-        transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-        className="flex gap-12 whitespace-nowrap text-xs font-bold uppercase tracking-widest text-muted-foreground/40"
+        transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
+        className="flex gap-12 whitespace-nowrap text-xs font-bold uppercase tracking-widest text-muted-foreground/80"
       >
         {Array.from({ length: 12 }).map((_, i) => (
           <span key={i}>Branderex.com</span>
