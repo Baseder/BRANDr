@@ -90,7 +90,7 @@ function Hero() {
           variants={stagger}
           className="space-y-8"
         >
-          <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 bg-card/80 backdrop-blur-md border border-border text-sm text-muted-foreground font-medium" data-testid="badge-established">
+          <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-card/80 backdrop-blur-md border border-border text-sm text-muted-foreground font-medium" data-testid="badge-established">
             <Zap className="w-4 h-4 text-primary" />
             Powering Digital Excellence Since 2014
           </motion.div>
@@ -142,7 +142,7 @@ function AboutUs() {
           className="grid lg:grid-cols-2 gap-12 items-center"
         >
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-card border border-border text-sm text-muted-foreground">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-card border border-border text-sm text-muted-foreground">
               <Zap className="w-4 h-4 text-primary" />
               About Us
             </div>
@@ -290,7 +290,7 @@ function Vision() {
           className="grid lg:grid-cols-2 gap-16 items-center"
         >
           <div className="space-y-8">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-card border border-border text-sm text-muted-foreground">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-card border border-border text-sm text-muted-foreground">
               <Shield className="w-4 h-4 text-primary" />
               Our Vision
             </div>
