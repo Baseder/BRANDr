@@ -623,7 +623,7 @@ function ContactForm() {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Full Name (Optional)</FormLabel>
+                        <FormLabel>Full Name</FormLabel>
                         <FormControl>
                           <Input 
                             placeholder="John Smith" 
@@ -660,7 +660,7 @@ function ContactForm() {
                     name="phone"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Phone Number (Optional)</FormLabel>
+                        <FormLabel>Phone Number</FormLabel>
                         <FormControl>
                           <Input 
                             type="tel" 
@@ -679,7 +679,7 @@ function ContactForm() {
                     name="projectType"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Project Type (Optional)</FormLabel>
+                        <FormLabel>Project Type</FormLabel>
                         <Select onValueChange={field.onChange} defaultValue={field.value}>
                           <FormControl>
                             <SelectTrigger data-testid="select-project-type">
@@ -703,7 +703,7 @@ function ContactForm() {
                     name="message"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Project Details (Optional)</FormLabel>
+                        <FormLabel>Project Details</FormLabel>
                         <FormControl>
                           <Textarea 
                             placeholder="Tell us about your project goals and requirements..."
