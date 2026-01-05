@@ -483,17 +483,17 @@ function GuaranteeSection() {
             <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-1">
               <Star className="w-10 h-10 text-yellow-400 mx-auto mb-2" />
               <h4 className="font-bold text-xs mb-1">Elite Service Provider</h4>
-              <p className="text-xs text-muted-foreground">Global Business Review 2025</p>
+              <p className="text-xs text-muted-foreground">Global Business Review 2024</p>
             </Card>
             <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-2">
               <Medal className="w-10 h-10 text-yellow-400 mx-auto mb-2" />
               <h4 className="font-bold text-xs mb-1">Innovation in Analytics</h4>
-              <p className="text-xs text-muted-foreground">Tech Leadership Awards 2025</p>
+              <p className="text-xs text-muted-foreground">Tech Leadership Awards 2022</p>
             </Card>
             <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-3">
               <Award className="w-10 h-10 text-yellow-400 mx-auto mb-2" />
               <h4 className="font-bold text-xs mb-1">Strategic Growth Leader</h4>
-              <p className="text-xs text-muted-foreground">Market Excellence 2025</p>
+              <p className="text-xs text-muted-foreground">Market Excellence 2020</p>
             </Card>
           </div>
         </motion.div>
