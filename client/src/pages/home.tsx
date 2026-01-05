@@ -90,7 +90,7 @@ function Hero() {
           variants={stagger}
           className="space-y-8"
         >
-          <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card/80 backdrop-blur-md border border-border text-sm text-muted-foreground" data-testid="badge-established">
+          <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card/80 backdrop-blur-md border border-border text-sm text-foreground font-black" data-testid="badge-established">
             <Zap className="w-4 h-4 text-primary" />
             Powering Digital Excellence Since 2014
           </motion.div>
@@ -107,7 +107,7 @@ function Hero() {
           
           <motion.p 
             variants={fadeInUp}
-            className="max-w-2xl mx-auto text-lg md:text-xl text-muted-foreground font-medium leading-relaxed"
+            className="max-w-2xl mx-auto text-lg md:text-xl text-foreground font-black leading-relaxed"
             data-testid="text-hero-subheadline"
           >
             Since 2014, Branderex has engineered high-performance digital ecosystems that satisfy both search engines and human users.
