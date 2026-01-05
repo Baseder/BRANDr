@@ -107,7 +107,7 @@ function Hero() {
           
           <motion.p 
             variants={fadeInUp}
-            className="max-w-xl mx-auto text-base md:text-lg text-foreground font-black leading-relaxed"
+            className="max-w-xl mx-auto text-sm md:text-base text-foreground font-black leading-relaxed"
             data-testid="text-hero-subheadline"
           >
             Since 2014, Branderex has engineered high-performance digital ecosystems that satisfy both search engines and human users.
