@@ -244,9 +244,15 @@ function Services() {
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-services-title">
             Our Services
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
             Three pillars of digital excellence, working in harmony to deliver exceptional results.
           </p>
+          <Button className="bg-purple-600 border-purple-600 text-white" asChild data-testid="button-services-cta">
+            <a href="#contact">
+              Get Started with Our Services
+              <ArrowRight className="ml-2 w-4 h-4" />
+            </a>
+          </Button>
         </motion.div>
 
         <motion.div 
@@ -310,7 +316,7 @@ function Vision() {
               Our priorities: Functionality and Clarity. We care about algorithms! For native promotion, we believe structural integrity and keyword placement are paramount. We balance this with "Information Comfort"—ensuring your clients understand your value and convert at high speed.
             </p>
             <div className="flex flex-wrap items-center gap-4">
-              <Button asChild data-testid="button-vision-cta">
+              <Button className="bg-purple-600 border-purple-600 text-white" asChild data-testid="button-vision-cta">
                 <a href="#contact">
                   Discuss Your Project
                   <ArrowRight className="ml-2 w-4 h-4" />
