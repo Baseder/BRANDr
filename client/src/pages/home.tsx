@@ -244,15 +244,9 @@ function Services() {
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-services-title">
             Our Services
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Three pillars of digital excellence, working in harmony to deliver exceptional results.
           </p>
-          <Button className="bg-purple-600 border-purple-600 text-white" asChild data-testid="button-services-cta">
-            <a href="#contact">
-              Get Started with Our Services
-              <ArrowRight className="ml-2 w-4 h-4" />
-            </a>
-          </Button>
         </motion.div>
 
         <motion.div 
@@ -260,7 +254,7 @@ function Services() {
           whileInView="animate"
           viewport={{ once: true, amount: 0.2 }}
           variants={stagger}
-          className="grid md:grid-cols-3 gap-6"
+          className="grid md:grid-cols-3 gap-6 mb-16"
         >
           {pillars.map((pillar, index) => (
             <motion.div key={pillar.title} variants={fadeInUp}>
@@ -285,6 +279,33 @@ function Services() {
               </Card>
             </motion.div>
           ))}
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.4 }}
+          className="flex flex-col items-center justify-center gap-6"
+        >
+          <div className="h-px w-24 bg-gradient-to-r from-transparent via-purple-500 to-transparent" />
+          <Button 
+            size="lg" 
+            className="group relative px-12 py-8 text-xl font-black uppercase tracking-widest bg-purple-600 hover:bg-purple-700 border-none text-white overflow-hidden shadow-[0_0_40px_-10px_rgba(168,85,247,0.5)] transition-all duration-300 hover:scale-105 active:scale-95"
+            asChild 
+            data-testid="button-services-cta"
+          >
+            <a href="#contact">
+              <span className="relative z-10 flex items-center gap-3">
+                Architect Your Ecosystem
+                <Zap className="w-6 h-6 fill-white group-hover:animate-pulse" />
+              </span>
+              <div className="absolute inset-0 bg-gradient-to-r from-purple-400/20 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000" />
+            </a>
+          </Button>
+          <p className="text-sm font-bold tracking-tighter text-muted-foreground uppercase opacity-50">
+            Structural Integrity • Algorithmic Performance
+          </p>
         </motion.div>
       </div>
     </section>
