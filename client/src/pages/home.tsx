@@ -74,12 +74,19 @@ function Hero() {
       <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] pointer-events-none select-none">
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
-          transition={{ duration: 80, repeat: Infinity, ease: "linear" }}
-          className="flex gap-20 whitespace-nowrap text-[60rem] md:text-[80rem] lg:text-[100rem] font-black uppercase tracking-tighter text-foreground"
+          transition={{ duration: 120, repeat: Infinity, ease: "linear" }}
+          className="flex w-fit whitespace-nowrap text-[60rem] md:text-[80rem] lg:text-[100rem] font-black uppercase tracking-tighter text-foreground"
         >
-          {Array.from({ length: 6 }).map((_, i) => (
-            <span key={i}>Branderex.com</span>
-          ))}
+          <div className="flex gap-20 pr-20">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <span key={i}>Branderex.com</span>
+            ))}
+          </div>
+          <div className="flex gap-20 pr-20">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <span key={i}>Branderex.com</span>
+            ))}
+          </div>
         </motion.div>
       </div>
       
@@ -378,12 +385,19 @@ function TrustBar() {
       <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] pointer-events-none select-none">
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
-          transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
-          className="flex gap-20 whitespace-nowrap text-[6rem] md:text-[9rem] lg:text-[12rem] font-black uppercase tracking-tighter text-foreground"
+          transition={{ duration: 80, repeat: Infinity, ease: "linear" }}
+          className="flex w-fit whitespace-nowrap text-[6rem] md:text-[9rem] lg:text-[12rem] font-black uppercase tracking-tighter text-foreground"
         >
-          {Array.from({ length: 6 }).map((_, i) => (
-            <span key={i}>Branderex.com</span>
-          ))}
+          <div className="flex gap-20 pr-20">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <span key={i}>Branderex.com</span>
+            ))}
+          </div>
+          <div className="flex gap-20 pr-20">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <span key={i}>Branderex.com</span>
+            ))}
+          </div>
         </motion.div>
       </div>
 
@@ -779,12 +793,19 @@ function Marquee() {
     <div className="py-4 border-y border-border/50 bg-background overflow-hidden flex whitespace-nowrap">
       <motion.div
         animate={{ x: ["0%", "-50%"] }}
-        transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-        className="flex gap-8 items-center text-sm font-bold tracking-widest text-foreground/50 uppercase"
+        transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
+        className="flex w-fit whitespace-nowrap text-sm font-bold tracking-widest text-foreground/50 uppercase"
       >
-        {Array.from({ length: 20 }).map((_, i) => (
-          <span key={i}>Branderex.com</span>
-        ))}
+        <div className="flex gap-8 pr-8">
+          {Array.from({ length: 20 }).map((_, i) => (
+            <span key={i}>Branderex.com</span>
+          ))}
+        </div>
+        <div className="flex gap-8 pr-8">
+          {Array.from({ length: 20 }).map((_, i) => (
+            <span key={i}>Branderex.com</span>
+          ))}
+        </div>
       </motion.div>
     </div>
   );
@@ -795,12 +816,19 @@ function SectionDivider() {
     <div className="py-4 border-y border-border/50 bg-card/20 overflow-hidden select-none pointer-events-none">
       <motion.div
         animate={{ x: ["0%", "-50%"] }}
-        transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
-        className="flex gap-12 whitespace-nowrap text-xs font-bold uppercase tracking-widest text-muted-foreground/80"
+        transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
+        className="flex w-fit whitespace-nowrap text-xs font-bold uppercase tracking-widest text-muted-foreground/80"
       >
-        {Array.from({ length: 12 }).map((_, i) => (
-          <span key={i}>Branderex.com</span>
-        ))}
+        <div className="flex gap-12 pr-12">
+          {Array.from({ length: 12 }).map((_, i) => (
+            <span key={i}>Branderex.com</span>
+          ))}
+        </div>
+        <div className="flex gap-12 pr-12">
+          {Array.from({ length: 12 }).map((_, i) => (
+            <span key={i}>Branderex.com</span>
+          ))}
+        </div>
       </motion.div>
     </div>
   );
