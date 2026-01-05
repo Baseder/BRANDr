@@ -379,7 +379,7 @@ function TrustBar() {
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
           transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
-          className="flex gap-20 whitespace-nowrap text-[8rem] md:text-[12rem] lg:text-[15rem] font-black uppercase tracking-tighter text-foreground"
+          className="flex gap-20 whitespace-nowrap text-[6rem] md:text-[9rem] lg:text-[12rem] font-black uppercase tracking-tighter text-foreground"
         >
           {Array.from({ length: 6 }).map((_, i) => (
             <span key={i}>Branderex.com</span>
