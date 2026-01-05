@@ -90,7 +90,7 @@ function Hero() {
           variants={stagger}
           className="space-y-8"
         >
-          <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card/80 backdrop-blur-md border border-border text-sm text-muted-foreground font-medium" data-testid="badge-established">
+          <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 bg-card/80 backdrop-blur-md border border-border text-sm text-muted-foreground font-medium" data-testid="badge-established">
             <Zap className="w-4 h-4 text-primary" />
             Powering Digital Excellence Since 2014
           </motion.div>
@@ -142,7 +142,7 @@ function AboutUs() {
           className="grid lg:grid-cols-2 gap-12 items-center"
         >
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border text-sm text-muted-foreground">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-card border border-border text-sm text-muted-foreground">
               <Zap className="w-4 h-4 text-primary" />
               About Us
             </div>
@@ -252,7 +252,7 @@ function Services() {
           {pillars.map((pillar, index) => (
             <motion.div key={pillar.title} variants={fadeInUp}>
               <Card className="p-8 h-full bg-card border-border hover-elevate transition-all duration-300" data-testid={`card-pillar-${index}`}>
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
+                <div className="w-12 h-12 bg-primary/10 flex items-center justify-center mb-6">
                   <pillar.icon className="w-6 h-6 text-primary" />
                 </div>
                 <h3 className="font-display text-xl font-semibold mb-3" data-testid={`text-pillar-title-${index}`}>
@@ -290,7 +290,7 @@ function Vision() {
           className="grid lg:grid-cols-2 gap-16 items-center"
         >
           <div className="space-y-8">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border text-sm text-muted-foreground">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-card border border-border text-sm text-muted-foreground">
               <Shield className="w-4 h-4 text-primary" />
               Our Vision
             </div>
@@ -397,7 +397,7 @@ function TrustBar() {
         >
           {trustItems.map((item, index) => (
             <div key={item.text} className="flex items-center gap-3 text-center" data-testid={`trust-item-${index}`}>
-              <div className="p-2 rounded-full bg-primary/5 border border-primary/10">
+              <div className="p-2 bg-primary/5 border border-primary/10">
                 <item.icon className="w-5 h-5 text-primary" />
               </div>
               <span className="text-sm md:text-base font-medium text-muted-foreground">{item.text}</span>
