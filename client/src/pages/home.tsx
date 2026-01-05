@@ -477,23 +477,23 @@ function GuaranteeSection() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-0">
               <Trophy className="w-10 h-10 text-yellow-400 mx-auto mb-2" />
-              <h4 className="font-bold text-xs mb-1">Best Digital Agency</h4>
-              <p className="text-xs text-muted-foreground">Web Excellence 2024</p>
+              <h4 className="font-bold text-xs mb-1">Top Business Partner 2025</h4>
+              <p className="text-xs text-muted-foreground">Digital Growth Summit</p>
             </Card>
             <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-1">
               <Star className="w-10 h-10 text-yellow-400 mx-auto mb-2" />
-              <h4 className="font-bold text-xs mb-1">Top Rated Agency</h4>
-              <p className="text-xs text-muted-foreground">Clutch 2023</p>
+              <h4 className="font-bold text-xs mb-1">Elite Service Provider</h4>
+              <p className="text-xs text-muted-foreground">Global Business Review 2025</p>
             </Card>
             <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-2">
               <Medal className="w-10 h-10 text-yellow-400 mx-auto mb-2" />
-              <h4 className="font-bold text-xs mb-1">Excellence in UX</h4>
-              <p className="text-xs text-muted-foreground">Design Awards 2023</p>
+              <h4 className="font-bold text-xs mb-1">Innovation in Analytics</h4>
+              <p className="text-xs text-muted-foreground">Tech Leadership Awards 2025</p>
             </Card>
             <Card className="p-4 bg-card border-border text-center" data-testid="card-award-home-3">
               <Award className="w-10 h-10 text-yellow-400 mx-auto mb-2" />
-              <h4 className="font-bold text-xs mb-1">Innovation Leader</h4>
-              <p className="text-xs text-muted-foreground">Tech Summit 2022</p>
+              <h4 className="font-bold text-xs mb-1">Strategic Growth Leader</h4>
+              <p className="text-xs text-muted-foreground">Market Excellence 2025</p>
             </Card>
           </div>
         </motion.div>
