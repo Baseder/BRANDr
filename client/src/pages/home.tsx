@@ -133,10 +133,10 @@ function AboutUs() {
           <div className="space-y-6">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border text-sm text-muted-foreground">
               <Zap className="w-4 h-4 text-primary" />
-              Branderex - Who We Are
+              About Us
             </div>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15]" data-testid="text-about-title">
-              A Decade of<br />
+              Branderex: A Decade of<br />
               <span className="text-primary">Digital Excellence</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
