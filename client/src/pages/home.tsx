@@ -136,7 +136,7 @@ function AboutUs() {
               About Us
             </div>
             <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15]" data-testid="text-about-title">
-              Branderex: A Decade of<br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-blue-400 to-primary bg-[length:200%_auto] animate-pulse">Branderex:</span> A Decade of<br />
               <span className="text-primary">Digital Excellence</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
