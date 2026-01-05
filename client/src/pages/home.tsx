@@ -139,7 +139,7 @@ function Hero() {
 
 function AboutUs() {
   return (
-    <section id="about" className="py-20 bg-card/30">
+    <section id="about" className="py-32 md:py-48 bg-card/30">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -232,7 +232,7 @@ function Services() {
   ];
 
   return (
-    <section id="services" className="py-20 bg-card/30">
+    <section id="services" className="py-32 md:py-48 bg-card/30">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -287,7 +287,7 @@ function Services() {
 
 function Vision() {
   return (
-    <section id="vision" className="py-20">
+    <section id="vision" className="py-32 md:py-48">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -443,7 +443,7 @@ function GuaranteeSection() {
   ];
 
   return (
-    <section id="guarantee" className="py-20">
+    <section id="guarantee" className="py-32 md:py-48">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -571,7 +571,7 @@ function ContactForm() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-card/30">
+    <section id="contact" className="py-32 md:py-48 bg-card/30">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
