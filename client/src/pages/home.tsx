@@ -242,7 +242,7 @@ function Services() {
           className="text-center mb-16"
         >
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-services-title">
-            Our <span className="text-purple-500">Services</span>
+            Our Services
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Three pillars of digital excellence, working in harmony to deliver exceptional results.
@@ -259,8 +259,8 @@ function Services() {
           {pillars.map((pillar, index) => (
             <motion.div key={pillar.title} variants={fadeInUp}>
               <Card className="p-8 h-full bg-card border-border hover-elevate transition-all duration-300" data-testid={`card-pillar-${index}`}>
-                <div className="w-12 h-12 bg-purple-500/10 flex items-center justify-center mb-6">
-                  <pillar.icon className="w-6 h-6 text-purple-500" />
+                <div className="w-12 h-12 bg-primary/10 flex items-center justify-center mb-6">
+                  <pillar.icon className="w-6 h-6 text-primary" />
                 </div>
                 <h3 className="font-display text-xl font-semibold mb-3" data-testid={`text-pillar-title-${index}`}>
                   {pillar.title}
@@ -271,7 +271,7 @@ function Services() {
                 <ul className="space-y-3">
                   {pillar.features.map((feature, featureIndex) => (
                     <li key={feature} className="flex items-center gap-3 text-sm" data-testid={`feature-${pillar.title.toLowerCase()}-${featureIndex}`}>
-                      <CheckCircle2 className="w-4 h-4 text-purple-500 flex-shrink-0" />
+                      <CheckCircle2 className="w-4 h-4 text-primary flex-shrink-0" />
                       <span className="text-muted-foreground">{feature}</span>
                     </li>
                   ))}
