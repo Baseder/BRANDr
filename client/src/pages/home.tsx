@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, MessageCircle, Award, Clock, Handshake, Trophy, Star, Medal } from "lucide-react";
+import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, MessageCircle, Award, Clock, Handshake, Trophy, Star, Medal, Smartphone, Cpu, Video, HelpCircle } from "lucide-react";
 import { SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -15,6 +15,7 @@ import { useMutation } from "@tanstack/react-query";
 import { apiRequest } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
 import { Link } from "wouter";
+import { Badge } from "@/components/ui/badge";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
@@ -228,6 +229,27 @@ function Services() {
       title: "Promotion",
       description: "Native promotion through semantic hierarchy and keyword-driven architecture. Organic growth that compounds.",
       features: ["SEO Optimization", "Semantic Structure", "Content Strategy"]
+    },
+    {
+      icon: Smartphone,
+      title: "Mobile App",
+      description: "Native and cross-platform mobile experiences coming soon. High-performance apps for iOS and Android.",
+      comingSoon: true,
+      features: ["iOS & Android", "Native Performance", "User-Centric Design"]
+    },
+    {
+      icon: Cpu,
+      title: "AI Systems",
+      description: "Custom AI solutions and LLM integrations coming soon. Intelligent automation for your business processes.",
+      comingSoon: true,
+      features: ["LLM Integration", "Predictive Analytics", "Process Automation"]
+    },
+    {
+      icon: Video,
+      title: "Video Generation",
+      description: "Automated video production and synthetic media coming soon. Scalable video content for modern marketing.",
+      comingSoon: true,
+      features: ["Synthetic Media", "Auto-Video Production", "Scale Content"]
     }
   ];
 
@@ -245,7 +267,7 @@ function Services() {
             Our Services
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Three pillars of digital excellence, working in harmony to deliver exceptional results.
+            Future-proof digital solutions, engineered for excellence.
           </p>
         </motion.div>
 
@@ -254,11 +276,17 @@ function Services() {
           whileInView="animate"
           viewport={{ once: true, amount: 0.2 }}
           variants={stagger}
-          className="grid md:grid-cols-3 gap-6"
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
         >
           {pillars.map((pillar, index) => (
             <motion.div key={pillar.title} variants={fadeInUp}>
-              <Card className="p-8 h-full bg-card border-border hover-elevate transition-all duration-300" data-testid={`card-pillar-${index}`}>
+              <Card className="p-8 h-full bg-card border-border hover-elevate transition-all duration-300 relative overflow-hidden" data-testid={`card-pillar-${index}`}>
+                {pillar.comingSoon && (
+                  <div className="absolute top-4 right-4 flex items-center gap-1.5 px-2 py-1 bg-purple-600/10 border border-purple-600/20 rounded-sm">
+                    <HelpCircle className="w-3 h-3 text-purple-400" />
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-purple-400">Coming Soon</span>
+                  </div>
+                )}
                 <div className="w-12 h-12 bg-primary/10 flex items-center justify-center mb-6">
                   <pillar.icon className="w-6 h-6 text-primary" />
                 </div>
@@ -270,7 +298,7 @@ function Services() {
                 </p>
                 <ul className="space-y-3">
                   {pillar.features.map((feature, featureIndex) => (
-                    <li key={feature} className="flex items-center gap-3 text-sm" data-testid={`feature-${pillar.title.toLowerCase()}-${featureIndex}`}>
+                    <li key={feature} className="flex items-center gap-3 text-sm" data-testid={`feature-${pillar.title.toLowerCase().replace(/\s+/g, '-')}-${featureIndex}`}>
                       <CheckCircle2 className="w-4 h-4 text-primary flex-shrink-0" />
                       <span className="text-muted-foreground">{feature}</span>
                     </li>
