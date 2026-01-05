@@ -155,7 +155,7 @@ export default function Guarantee() {
 
       <footer className="border-t border-border py-8">
         <div className="max-w-7xl mx-auto px-6 text-center text-sm text-muted-foreground">
-          <span className="font-display font-bold text-foreground">Branderex</span> • Powering Digital Excellence Since 2014
+          <span className="font-display font-bold text-foreground">Branderex.com</span> • Powering Digital Excellence Since 2014
         </div>
       </footer>
     </div>

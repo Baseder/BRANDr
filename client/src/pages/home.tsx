@@ -40,7 +40,7 @@ function Header() {
     >
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
         <a href="#" className="font-display text-xl font-bold tracking-tight" data-testid="link-logo">
-          Branderex
+          Branderex.com
         </a>
         <div className="hidden md:flex items-center gap-8">
           <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">
@@ -697,7 +697,7 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-2">
-            <span className="font-display text-lg font-bold">Branderex</span>
+            <span className="font-display text-lg font-bold">Branderex.com</span>
             <span className="text-muted-foreground text-sm">• Powering Digital Excellence Since 2014</span>
           </div>
           <div className="flex items-center gap-6">
