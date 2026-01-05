@@ -525,6 +525,7 @@ function ContactForm() {
     defaultValues: {
       name: "",
       email: "",
+      phone: "",
       projectType: undefined,
       message: "",
     },
@@ -653,13 +654,32 @@ function ContactForm() {
                       </FormItem>
                     )}
                   />
+
+                  <FormField
+                    control={form.control}
+                    name="phone"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Phone Number (Optional)</FormLabel>
+                        <FormControl>
+                          <Input 
+                            type="tel" 
+                            placeholder="+1 (555) 000-0000" 
+                            {...field} 
+                            data-testid="input-phone"
+                          />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )}
+                  />
                   
                   <FormField
                     control={form.control}
                     name="projectType"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Project Type</FormLabel>
+                        <FormLabel>Project Type (Optional)</FormLabel>
                         <Select onValueChange={field.onChange} defaultValue={field.value}>
                           <FormControl>
                             <SelectTrigger data-testid="select-project-type">
