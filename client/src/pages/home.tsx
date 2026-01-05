@@ -75,7 +75,7 @@ function Hero() {
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
           transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
-          className="flex gap-20 whitespace-nowrap text-[20rem] md:text-[30rem] lg:text-[40rem] font-black uppercase tracking-tighter text-foreground"
+          className="flex gap-20 whitespace-nowrap text-[30rem] md:text-[45rem] lg:text-[60rem] font-black uppercase tracking-tighter text-foreground"
         >
           {Array.from({ length: 6 }).map((_, i) => (
             <span key={i}>Branderex.com</span>
@@ -379,7 +379,7 @@ function TrustBar() {
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
           transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
-          className="flex gap-20 whitespace-nowrap text-[20rem] md:text-[30rem] lg:text-[40rem] font-black uppercase tracking-tighter text-foreground"
+          className="flex gap-20 whitespace-nowrap text-[30rem] md:text-[45rem] lg:text-[60rem] font-black uppercase tracking-tighter text-foreground"
         >
           {Array.from({ length: 6 }).map((_, i) => (
             <span key={i}>Branderex.com</span>
