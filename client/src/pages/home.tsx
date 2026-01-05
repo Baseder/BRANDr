@@ -740,11 +740,11 @@ function ContactForm() {
                   <Button 
                     type="submit" 
                     size="lg" 
-                    className="w-full"
+                    className="w-full bg-purple-600 border-purple-600 text-white"
                     disabled={mutation.isPending}
                     data-testid="button-submit"
                   >
-                    {mutation.isPending ? "Sending..." : "Submit Inquiry"}
+                    {mutation.isPending ? "Sending..." : "Discuss Your Project"}
                     {!mutation.isPending && <ArrowRight className="ml-2 w-4 h-4" />}
                   </Button>
                 </form>
