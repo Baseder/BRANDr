@@ -779,7 +779,7 @@ function SectionDivider() {
         className="flex gap-12 whitespace-nowrap text-xs font-bold uppercase tracking-widest text-muted-foreground/40"
       >
         {Array.from({ length: 12 }).map((_, i) => (
-          <span key={i}>Branderex.com • Structural Integrity • Algorithmic Performance</span>
+          <span key={i}>Branderex.com</span>
         ))}
       </motion.div>
     </div>
