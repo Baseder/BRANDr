@@ -239,24 +239,14 @@ function Services() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6 }}
-          className="flex flex-col md:flex-row items-center justify-between gap-8 mb-16"
+          className="text-center mb-16"
         >
-          <div className="text-center md:text-left">
-            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-services-title">
-              Our Services
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl">
-              Three pillars of digital excellence, working in harmony to deliver exceptional results.
-            </p>
-          </div>
-          <Button 
-            size="lg" 
-            className="min-w-[140px] px-8 py-6 text-xl font-black bg-purple-600 border-purple-600 text-white hover-elevate active-elevate-2 transition-all duration-300" 
-            asChild 
-            data-testid="button-services-cta"
-          >
-            <a href="#contact">GET IT</a>
-          </Button>
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-services-title">
+            Our Services
+          </h2>
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+            Three pillars of digital excellence, working in harmony to deliver exceptional results.
+          </p>
         </motion.div>
 
         <motion.div 
@@ -289,6 +279,23 @@ function Services() {
               </Card>
             </motion.div>
           ))}
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="mt-16 flex justify-center"
+        >
+          <Button 
+            size="lg" 
+            className="min-w-[140px] px-8 py-6 text-xl font-black bg-purple-600 border-purple-600 text-white hover-elevate active-elevate-2 transition-all duration-300" 
+            asChild 
+            data-testid="button-services-cta"
+          >
+            <a href="#contact">GET IT</a>
+          </Button>
         </motion.div>
       </div>
     </section>
