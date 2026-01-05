@@ -135,8 +135,8 @@ function AboutUs() {
               <Zap className="w-4 h-4 text-primary" />
               About Us
             </div>
-            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15]" data-testid="text-about-title">
-              <span className="text-[#a855f7] font-black">Branderex:</span> A Decade of<br />
+            <h2 className="font-display text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.05]" data-testid="text-about-title">
+              <span className="text-[#a855f7] font-black text-6xl md:text-7xl lg:text-8xl block mb-2">Branderex:</span> A Decade of<br />
               <span className="text-primary">Digital Excellence</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
