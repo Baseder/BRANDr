@@ -43,6 +43,9 @@ function Header() {
           Branderex
         </a>
         <div className="hidden md:flex items-center gap-8">
+          <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">
+            About Us
+          </a>
           <a href="#services" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-services">
             Services
           </a>
@@ -109,6 +112,78 @@ function Hero() {
             <Button size="lg" variant="outline" className="min-w-[180px]" asChild data-testid="button-hero-learn">
               <a href="#services">Learn More</a>
             </Button>
+          </motion.div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function AboutUs() {
+  return (
+    <section id="about" className="py-20 bg-card/30">
+      <div className="max-w-7xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="grid lg:grid-cols-2 gap-12 items-center"
+        >
+          <div className="space-y-6">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border text-sm text-muted-foreground">
+              <Zap className="w-4 h-4 text-primary" />
+              About Us
+            </div>
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15]" data-testid="text-about-title">
+              A Decade of<br />
+              <span className="text-primary">Digital Excellence</span>
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-about-description">
+              Founded in 2014, Branderex emerged from a simple belief: digital success requires more than just great design. It demands structural integrity, algorithmic understanding, and unwavering commitment to results.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              Over the past decade, we've partnered with businesses across industries to build digital ecosystems that not only look exceptional but perform at the highest level. Our team combines technical expertise with creative vision to deliver solutions that drive real growth.
+            </p>
+            <div className="flex flex-wrap gap-4 pt-4">
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-5 h-5 text-primary" />
+                <span className="text-sm">Founded in 2014</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-5 h-5 text-primary" />
+                <span className="text-sm">500+ Projects</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-5 h-5 text-primary" />
+                <span className="text-sm">Global Clients</span>
+              </div>
+            </div>
+          </div>
+          
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="grid grid-cols-2 gap-4"
+          >
+            <Card className="p-6 bg-card border-border" data-testid="card-about-stat-1">
+              <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">10+</div>
+              <p className="text-sm text-muted-foreground">Years Experience</p>
+            </Card>
+            <Card className="p-6 bg-card border-border" data-testid="card-about-stat-2">
+              <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">500+</div>
+              <p className="text-sm text-muted-foreground">Projects Completed</p>
+            </Card>
+            <Card className="p-6 bg-card border-border" data-testid="card-about-stat-3">
+              <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">50+</div>
+              <p className="text-sm text-muted-foreground">Team Members</p>
+            </Card>
+            <Card className="p-6 bg-card border-border" data-testid="card-about-stat-4">
+              <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">30+</div>
+              <p className="text-sm text-muted-foreground">Countries Served</p>
+            </Card>
           </motion.div>
         </motion.div>
       </div>
@@ -626,6 +701,9 @@ function Footer() {
             <span className="text-muted-foreground text-sm">• Powering Digital Excellence Since 2014</span>
           </div>
           <div className="flex items-center gap-6">
+            <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              About Us
+            </a>
             <a href="#services" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Services
             </a>
@@ -656,6 +734,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <AboutUs />
         <Services />
         <Vision />
         <TrustBar />
