@@ -74,7 +74,7 @@ function Hero() {
       <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] pointer-events-none select-none">
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
-          transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
+          transition={{ duration: 80, repeat: Infinity, ease: "linear" }}
           className="flex gap-20 whitespace-nowrap text-[60rem] md:text-[80rem] lg:text-[100rem] font-black uppercase tracking-tighter text-foreground"
         >
           {Array.from({ length: 6 }).map((_, i) => (
