@@ -779,7 +779,7 @@ function ContactForm() {
                   <Button 
                     type="submit" 
                     size="lg" 
-                    className="w-full bg-purple-600 border-purple-600 text-white"
+                    className="w-full bg-primary border-primary text-white"
                     disabled={mutation.isPending}
                     data-testid="button-submit"
                   >
