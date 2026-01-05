@@ -121,7 +121,7 @@ function Hero() {
           </motion.p>
           
           <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button size="lg" className="min-w-[180px] backdrop-blur-md" asChild data-testid="button-hero-start">
+            <Button size="lg" className="min-w-[180px] backdrop-blur-md bg-purple-600 border-purple-600 text-white" asChild data-testid="button-hero-start">
               <a href="#contact">
                 Start a Project
                 <ArrowRight className="ml-2 w-4 h-4" />
