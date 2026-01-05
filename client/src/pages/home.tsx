@@ -70,9 +70,20 @@ function Header() {
 function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-20 pb-20 overflow-hidden bg-background">
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-primary/10 rounded-full blur-3xl opacity-30" />
+      {/* Massive Background Marquee */}
+      <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] pointer-events-none select-none">
+        <motion.div
+          animate={{ x: ["0%", "-50%"] }}
+          transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
+          className="flex gap-20 whitespace-nowrap text-[15rem] md:text-[20rem] font-black uppercase tracking-tighter text-foreground"
+        >
+          {Array.from({ length: 6 }).map((_, i) => (
+            <span key={i}>Branderex.com</span>
+          ))}
+        </motion.div>
+      </div>
       
-      <div className="relative max-w-7xl mx-auto px-6 text-center">
+      <div className="relative max-w-7xl mx-auto px-6 text-center z-10">
         <motion.div
           initial="initial"
           animate="animate"
