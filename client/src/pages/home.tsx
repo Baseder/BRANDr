@@ -239,19 +239,23 @@ function Services() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="flex flex-col md:flex-row items-center justify-between gap-8 mb-16"
         >
-          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-services-title">
-            Our Services
-          </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-            Three pillars of digital excellence, working in harmony to deliver exceptional results.
-          </p>
-          <Button className="bg-purple-600 border-purple-600 text-white" asChild data-testid="button-services-cta">
-            <a href="#contact">
-              Get Started with Our Services
-              <ArrowRight className="ml-2 w-4 h-4" />
-            </a>
+          <div className="text-center md:text-left">
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-4" data-testid="text-services-title">
+              Our Services
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl">
+              Three pillars of digital excellence, working in harmony to deliver exceptional results.
+            </p>
+          </div>
+          <Button 
+            size="lg" 
+            className="min-w-[140px] px-8 py-6 text-xl font-black bg-purple-600 border-purple-600 text-white hover-elevate active-elevate-2 transition-all duration-300" 
+            asChild 
+            data-testid="button-services-cta"
+          >
+            <a href="#contact">GET IT</a>
           </Button>
         </motion.div>
 
