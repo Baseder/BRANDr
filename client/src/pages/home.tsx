@@ -46,8 +46,8 @@ function Header() {
           <a href="#services" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-services">
             Services
           </a>
-          <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-philosophy">
-            Philosophy
+          <a href="#vision" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-vision">
+            Vision
           </a>
           <a href="#guarantee" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-guarantee">
             Guarantee
@@ -192,9 +192,9 @@ function Services() {
   );
 }
 
-function Philosophy() {
+function Vision() {
   return (
-    <section id="philosophy" className="py-20">
+    <section id="vision" className="py-20">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -206,18 +206,18 @@ function Philosophy() {
           <div className="space-y-8">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border text-sm text-muted-foreground">
               <Shield className="w-4 h-4 text-primary" />
-              Our Philosophy
+              Our Vision
             </div>
-            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15]" data-testid="text-philosophy-title">
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15]" data-testid="text-vision-title">
               Functionality and Clarity.<br />
               <span className="text-muted-foreground">Built for Algorithms,</span><br />
               Designed for People.
             </h2>
-            <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-philosophy-description">
+            <p className="text-lg text-muted-foreground leading-relaxed" data-testid="text-vision-description">
               Our priorities: Functionality and Clarity. We care about algorithms! For native promotion, we believe structural integrity and keyword placement are paramount. We balance this with "Information Comfort"—ensuring your clients understand your value and convert at high speed.
             </p>
             <div className="flex flex-wrap items-center gap-4">
-              <Button asChild data-testid="button-philosophy-cta">
+              <Button asChild data-testid="button-vision-cta">
                 <a href="#contact">
                   Discuss Your Project
                   <ArrowRight className="ml-2 w-4 h-4" />
@@ -233,7 +233,7 @@ function Philosophy() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}
             >
-              <Card className="p-6 bg-card border-border" data-testid="card-philosophy-stat-1">
+              <Card className="p-6 bg-card border-border" data-testid="card-vision-stat-1">
                 <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">10+</div>
                 <p className="text-sm text-muted-foreground">Years of Excellence</p>
               </Card>
@@ -244,7 +244,7 @@ function Philosophy() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              <Card className="p-6 bg-card border-border" data-testid="card-philosophy-stat-2">
+              <Card className="p-6 bg-card border-border" data-testid="card-vision-stat-2">
                 <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">100%</div>
                 <p className="text-sm text-muted-foreground">Client Satisfaction</p>
               </Card>
@@ -255,7 +255,7 @@ function Philosophy() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              <Card className="p-6 bg-card border-border" data-testid="card-philosophy-stat-3">
+              <Card className="p-6 bg-card border-border" data-testid="card-vision-stat-3">
                 <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">500+</div>
                 <p className="text-sm text-muted-foreground">Projects Delivered</p>
               </Card>
@@ -266,7 +266,7 @@ function Philosophy() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.4 }}
             >
-              <Card className="p-6 bg-card border-border" data-testid="card-philosophy-stat-4">
+              <Card className="p-6 bg-card border-border" data-testid="card-vision-stat-4">
                 <div className="text-3xl md:text-4xl font-display font-bold text-primary mb-2">24/7</div>
                 <p className="text-sm text-muted-foreground">Support Available</p>
               </Card>
@@ -629,8 +629,8 @@ function Footer() {
             <a href="#services" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Services
             </a>
-            <a href="#philosophy" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-              Philosophy
+            <a href="#vision" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+              Vision
             </a>
             <a href="#guarantee" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Guarantee
@@ -657,7 +657,7 @@ export default function Home() {
       <main>
         <Hero />
         <Services />
-        <Philosophy />
+        <Vision />
         <TrustBar />
         <GuaranteeSection />
         <ContactForm />
