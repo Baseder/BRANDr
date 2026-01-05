@@ -362,19 +362,34 @@ function TrustBar() {
   ];
 
   return (
-    <section className="py-12 border-y border-border bg-card/50">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="py-24 border-y border-border/40 relative overflow-hidden">
+      {/* Massive Background Marquee */}
+      <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] pointer-events-none select-none">
+        <motion.div
+          animate={{ x: ["0%", "-50%"] }}
+          transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
+          className="flex gap-20 whitespace-nowrap text-[15rem] md:text-[20rem] font-black uppercase tracking-tighter text-foreground"
+        >
+          {Array.from({ length: 6 }).map((_, i) => (
+            <span key={i}>Branderex.com</span>
+          ))}
+        </motion.div>
+      </div>
+
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="flex flex-wrap justify-center items-center gap-8 md:gap-16"
+          className="flex flex-wrap justify-center items-center gap-12 md:gap-24"
         >
           {trustItems.map((item, index) => (
-            <div key={item.text} className="flex items-center gap-3" data-testid={`trust-item-${index}`}>
-              <item.icon className="w-5 h-5 text-primary" />
-              <span className="text-sm md:text-base font-medium text-muted-foreground">{item.text}</span>
+            <div key={item.text} className="flex flex-col items-center gap-4 text-center" data-testid={`trust-item-${index}`}>
+              <div className="p-4 rounded-full bg-primary/5 border border-primary/10">
+                <item.icon className="w-8 h-8 text-primary" />
+              </div>
+              <span className="text-xl md:text-2xl font-display font-black tracking-tight text-foreground">{item.text}</span>
             </div>
           ))}
         </motion.div>
@@ -750,17 +765,11 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
-        <Marquee />
         <AboutUs />
-        <Marquee />
         <Services />
-        <Marquee />
         <Vision />
-        <Marquee />
         <TrustBar />
-        <Marquee />
         <GuaranteeSection />
-        <Marquee />
         <ContactForm />
       </main>
       <Footer />
