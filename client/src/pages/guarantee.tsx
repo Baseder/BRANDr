@@ -97,22 +97,22 @@ export default function Guarantee() {
             <h2 className="font-display text-2xl font-bold text-center mb-8">Awards & Recognition</h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <Card className="p-6 bg-card border-border text-center" data-testid="card-award-0">
-                <Trophy className="w-8 h-8 text-yellow-500 mx-auto mb-3" />
+                <Trophy className="w-12 h-12 text-yellow-400 mx-auto mb-3" />
                 <h3 className="font-bold text-sm mb-1">Best Digital Agency</h3>
                 <p className="text-xs text-muted-foreground">Web Excellence 2024</p>
               </Card>
               <Card className="p-6 bg-card border-border text-center" data-testid="card-award-1">
-                <Star className="w-8 h-8 text-yellow-500 mx-auto mb-3" />
+                <Star className="w-12 h-12 text-amber-500 mx-auto mb-3" />
                 <h3 className="font-bold text-sm mb-1">Top Rated Agency</h3>
                 <p className="text-xs text-muted-foreground">Clutch 2023</p>
               </Card>
               <Card className="p-6 bg-card border-border text-center" data-testid="card-award-2">
-                <Medal className="w-8 h-8 text-yellow-500 mx-auto mb-3" />
+                <Medal className="w-12 h-12 text-orange-400 mx-auto mb-3" />
                 <h3 className="font-bold text-sm mb-1">Excellence in UX</h3>
                 <p className="text-xs text-muted-foreground">Design Awards 2023</p>
               </Card>
               <Card className="p-6 bg-card border-border text-center" data-testid="card-award-3">
-                <Award className="w-8 h-8 text-yellow-500 mx-auto mb-3" />
+                <Award className="w-12 h-12 text-primary mx-auto mb-3" />
                 <h3 className="font-bold text-sm mb-1">Innovation Leader</h3>
                 <p className="text-xs text-muted-foreground">Tech Summit 2022</p>
               </Card>
