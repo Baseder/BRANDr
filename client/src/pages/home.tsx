@@ -770,6 +770,22 @@ function Marquee() {
   );
 }
 
+function SectionDivider() {
+  return (
+    <div className="py-4 border-y border-border/50 bg-card/20 overflow-hidden select-none pointer-events-none">
+      <motion.div
+        animate={{ x: ["0%", "-50%"] }}
+        transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+        className="flex gap-12 whitespace-nowrap text-xs font-bold uppercase tracking-widest text-muted-foreground/40"
+      >
+        {Array.from({ length: 12 }).map((_, i) => (
+          <span key={i}>Branderex.com • Structural Integrity • Algorithmic Performance</span>
+        ))}
+      </motion.div>
+    </div>
+  );
+}
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -777,11 +793,15 @@ export default function Home() {
       <main>
         <Hero />
         <AboutUs />
+        <SectionDivider />
         <Services />
+        <SectionDivider />
         <Vision />
         <TrustBar />
         <GuaranteeSection />
+        <SectionDivider />
         <ContactForm />
+        <SectionDivider />
       </main>
       <Footer />
     </div>
