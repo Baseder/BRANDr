@@ -374,12 +374,12 @@ function TrustBar() {
 
   return (
     <section className="py-12 border-y border-border bg-card/50 relative overflow-hidden">
-      {/* Massive Background Marquee */}
+      {/* Background Marquee - Sized to Section */}
       <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] pointer-events-none select-none">
         <motion.div
           animate={{ x: ["0%", "-50%"] }}
           transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
-          className="flex gap-20 whitespace-nowrap text-[60rem] md:text-[80rem] lg:text-[100rem] font-black uppercase tracking-tighter text-foreground"
+          className="flex gap-20 whitespace-nowrap text-[8rem] md:text-[12rem] lg:text-[15rem] font-black uppercase tracking-tighter text-foreground"
         >
           {Array.from({ length: 6 }).map((_, i) => (
             <span key={i}>Branderex.com</span>
