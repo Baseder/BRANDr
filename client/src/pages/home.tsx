@@ -623,7 +623,7 @@ function ContactForm() {
                     name="name"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Full Name</FormLabel>
+                        <FormLabel>Full Name (Optional)</FormLabel>
                         <FormControl>
                           <Input 
                             placeholder="John Smith" 
@@ -641,7 +641,7 @@ function ContactForm() {
                     name="email"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Email Address</FormLabel>
+                        <FormLabel>Email Address (Optional)</FormLabel>
                         <FormControl>
                           <Input 
                             type="email" 
@@ -703,7 +703,7 @@ function ContactForm() {
                     name="message"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>Project Details</FormLabel>
+                        <FormLabel>Project Details (Optional)</FormLabel>
                         <FormControl>
                           <Textarea 
                             placeholder="Tell us about your project goals and requirements..."
