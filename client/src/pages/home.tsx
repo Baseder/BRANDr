@@ -728,17 +728,39 @@ function Footer() {
   );
 }
 
+function Marquee() {
+  return (
+    <div className="py-4 border-y border-border/50 bg-background overflow-hidden flex whitespace-nowrap">
+      <motion.div
+        animate={{ x: ["0%", "-50%"] }}
+        transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+        className="flex gap-8 items-center text-sm font-bold tracking-widest text-foreground/50 uppercase"
+      >
+        {Array.from({ length: 20 }).map((_, i) => (
+          <span key={i}>Branderex.com</span>
+        ))}
+      </motion.div>
+    </div>
+  );
+}
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Header />
       <main>
         <Hero />
+        <Marquee />
         <AboutUs />
+        <Marquee />
         <Services />
+        <Marquee />
         <Vision />
+        <Marquee />
         <TrustBar />
+        <Marquee />
         <GuaranteeSection />
+        <Marquee />
         <ContactForm />
       </main>
       <Footer />
