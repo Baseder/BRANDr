@@ -59,6 +59,9 @@ function Header() {
           <Link href="/ai-systems" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-ai-systems">
             AI Systems
           </Link>
+          <Link href="/news" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-news">
+            Articles & News
+          </Link>
           <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-contact">
             Contact
           </a>

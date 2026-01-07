@@ -7,6 +7,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Guarantee from "@/pages/guarantee";
 import AiSystems from "@/pages/ai-systems";
+import NewsPage from "@/pages/news";
 import { ChatWidget } from "@/components/chat-widget";
 
 function Router() {
@@ -15,6 +16,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/guarantee" component={Guarantee} />
       <Route path="/ai-systems" component={AiSystems} />
+      <Route path="/news" component={NewsPage} />
       <Route component={NotFound} />
     </Switch>
   );
