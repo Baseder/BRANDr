@@ -43,11 +43,12 @@ export async function getUncachableResendClient() {
 
 export async function sendContactEmail(data: any) {
   try {
-    const { client, fromEmail } = await getUncachableResendClient();
+    const { client } = await getUncachableResendClient();
+    const recipientEmail = process.env.CONTACT_EMAIL || 'marronic833@gmail.com';
     
-    await client.emails.send({
-      from: fromEmail || 'onboarding@resend.dev',
-      to: 'contact@branderex.com',
+    const result = await client.emails.send({
+      from: 'onboarding@resend.dev',
+      to: recipientEmail,
       subject: `New Contact Form Submission: ${data.projectType || 'General'}`,
       html: `
         <h1>New Contact Inquiry</h1>
@@ -59,7 +60,7 @@ export async function sendContactEmail(data: any) {
         <p>${data.message || 'No message provided'}</p>
       `
     });
-    console.log('Contact email sent successfully');
+    console.log('Contact email sent successfully:', result);
   } catch (error) {
     console.error('Failed to send contact email:', error);
     // Don't throw error to avoid breaking the main request flow
