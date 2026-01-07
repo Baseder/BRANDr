@@ -3,6 +3,7 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { contactFormSchema } from "@shared/schema";
 import { ZodError } from "zod";
+import { sendContactEmail } from "./email";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -12,6 +13,10 @@ export async function registerRoutes(
     try {
       const validatedData = contactFormSchema.parse(req.body);
       const submission = await storage.createContactSubmission(validatedData);
+      
+      // Send email notification
+      await sendContactEmail(validatedData);
+      
       res.status(201).json({ 
         success: true, 
         message: "Thank you for your inquiry. We'll get back to you within 24 hours.",
