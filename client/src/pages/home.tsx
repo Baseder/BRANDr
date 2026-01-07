@@ -665,7 +665,7 @@ function ContactForm() {
                   asChild
                   data-testid="button-whatsapp"
                 >
-                  <a href="https://wa.me/message/QDVIXXYUPWQRI1" target="_blank" rel="noopener noreferrer">
+                  <a href="https://wa.me/18482366764" target="_blank" rel="noopener noreferrer">
                     <SiWhatsapp className="w-5 h-5 mr-2" />
                     Chat on WhatsApp
                   </a>
@@ -678,7 +678,7 @@ function ContactForm() {
                   asChild
                   data-testid="button-email-direct"
                 >
-                  <a href="mailto:contact@branderex.com">
+                  <a href="mailto:marronic833@gmail.com">
                     <Mail className="w-5 h-5 mr-2" />
                     Email Us Directly
                   </a>
