@@ -7,7 +7,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { insertMessageSchema, type InsertMessage } from "@shared/schema";
+import { contactFormSchema, type ContactFormData } from "@shared/schema";
 import { useMutation } from "@tanstack/react-query";
 import { apiRequest, queryClient } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
@@ -18,19 +18,19 @@ export function ChatWidget() {
   const { toast } = useToast();
   const [isSubmitted, setIsSubmitted] = useState(false);
 
-  const form = useForm<InsertMessage>({
-    resolver: zodResolver(insertMessageSchema),
+  const form = useForm<ContactFormData>({
+    resolver: zodResolver(contactFormSchema),
     defaultValues: {
       name: "",
       email: "",
       phone: "",
-      projectType: "Chat Inquiry",
+      projectType: "other",
       message: ""
     }
   });
 
   const mutation = useMutation({
-    mutationFn: async (data: InsertMessage) => {
+    mutationFn: async (data: ContactFormData) => {
       const res = await apiRequest("POST", "/api/contact", data);
       return res.json();
     },
@@ -51,7 +51,7 @@ export function ChatWidget() {
     }
   });
 
-  const onSubmit = (data: InsertMessage) => {
+  const onSubmit = (data: ContactFormData) => {
     mutation.mutate(data);
   };
 
