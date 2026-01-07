@@ -657,27 +657,29 @@ function ContactForm() {
             
             <div className="pt-4 border-t border-border">
               <p className="text-sm text-muted-foreground mb-4">Or reach us directly via WhatsApp or Email:</p>
-              <div className="flex flex-col gap-4">
+              <div className="flex flex-col gap-3 max-w-[240px]">
                 <Button 
                   variant="outline" 
-                  className="w-full bg-[#25D366]/10 border-[#25D366]/30 text-[#25D366] hover:bg-[#25D366]/20 py-6"
+                  size="sm"
+                  className="w-full bg-[#25D366]/10 border-[#25D366]/30 text-[#25D366] hover:bg-[#25D366]/20"
                   asChild
                   data-testid="button-whatsapp"
                 >
                   <a href="https://wa.me/message/QDVIXXYUPWQRI1" target="_blank" rel="noopener noreferrer">
-                    <SiWhatsapp className="w-5 h-5 mr-2" />
+                    <SiWhatsapp className="w-4 h-4 mr-2" />
                     Chat on WhatsApp
                   </a>
                 </Button>
 
                 <Button 
                   variant="outline" 
-                  className="w-full bg-primary/10 border-primary/30 text-primary hover:bg-primary/20 py-6"
+                  size="sm"
+                  className="w-full bg-primary/10 border-primary/30 text-primary hover:bg-primary/20"
                   asChild
                   data-testid="button-email-direct"
                 >
                   <a href="mailto:contact@branderex.com">
-                    <Mail className="w-5 h-5 mr-2" />
+                    <Mail className="w-4 h-4 mr-2" />
                     Email Us Directly
                   </a>
                 </Button>
