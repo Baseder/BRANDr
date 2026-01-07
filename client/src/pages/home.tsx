@@ -657,10 +657,10 @@ function ContactForm() {
             
             <div className="pt-4 border-t border-border">
               <p className="text-sm text-muted-foreground mb-4">Or reach us directly via WhatsApp or Email:</p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="flex flex-col gap-4">
                 <Button 
                   variant="outline" 
-                  className="flex-1 bg-[#25D366]/10 border-[#25D366]/30 text-[#25D366] hover:bg-[#25D366]/20"
+                  className="w-full bg-[#25D366]/10 border-[#25D366]/30 text-[#25D366] hover:bg-[#25D366]/20 py-6"
                   asChild
                   data-testid="button-whatsapp"
                 >
@@ -672,7 +672,7 @@ function ContactForm() {
 
                 <Button 
                   variant="outline" 
-                  className="flex-1 bg-primary/10 border-primary/30 text-primary hover:bg-primary/20"
+                  className="w-full bg-primary/10 border-primary/30 text-primary hover:bg-primary/20 py-6"
                   asChild
                   data-testid="button-email-direct"
                 >
