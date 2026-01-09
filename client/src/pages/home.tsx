@@ -243,22 +243,19 @@ function Services() {
     {
       icon: Smartphone,
       title: "Mobile App",
-      description: "Native and cross-platform mobile experiences coming soon. High-performance apps for iOS and Android.",
-      comingSoon: true,
+      description: "Native and cross-platform mobile experiences. High-performance apps for iOS and Android built for conversion.",
       features: ["iOS & Android", "Native Performance", "User-Centric Design"]
     },
     {
       icon: Cpu,
       title: "AI Systems",
-      description: "Custom AI solutions and LLM integrations coming soon. Intelligent automation for your business processes.",
-      comingSoon: true,
+      description: "Custom AI solutions and LLM integrations. Intelligent automation for your business processes and data analysis.",
       features: ["LLM Integration", "Predictive Analytics", "Process Automation"]
     },
     {
       icon: Video,
       title: "Video Generation",
-      description: "Automated video production and synthetic media coming soon. Scalable video content for modern marketing.",
-      comingSoon: true,
+      description: "Automated video production and synthetic media. Scalable video content for modern marketing at scale.",
       features: ["Synthetic Media", "Auto-Video Production", "Scale Content"]
     }
   ];
