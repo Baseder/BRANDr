@@ -288,12 +288,6 @@ function Services() {
           {pillars.map((pillar, index) => (
             <motion.div key={pillar.title} variants={fadeInUp}>
               <Card className="p-8 h-full bg-card border-border hover-elevate transition-all duration-300 relative overflow-hidden" data-testid={`card-pillar-${index}`}>
-                {pillar.comingSoon && (
-                  <div className="absolute top-4 right-4 flex items-center gap-1.5 px-2 py-1 bg-purple-600/10 border border-purple-600/20 rounded-sm">
-                    <HelpCircle className="w-3 h-3 text-purple-400" />
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-purple-400">Coming Soon</span>
-                  </div>
-                )}
                 <div className="w-12 h-12 bg-primary/10 flex items-center justify-center mb-6">
                   <pillar.icon className="w-6 h-6 text-primary" />
                 </div>
