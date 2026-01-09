@@ -31,6 +31,8 @@ const stagger = {
   }
 };
 
+import { Logo } from "@/components/logo";
+
 function Header() {
   return (
     <motion.header 
@@ -40,9 +42,11 @@ function Header() {
       className="fixed top-0 left-0 right-0 z-50 border-b border-border/40 bg-background/80 backdrop-blur-xl"
     >
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
-        <a href="#" className="font-display text-xl font-bold tracking-tight" data-testid="link-logo">
-          Branderex.com
-        </a>
+        <Link href="/">
+          <a className="hover:opacity-80 transition-opacity" data-testid="link-logo">
+            <Logo />
+          </a>
+        </Link>
         <div className="hidden md:flex items-center gap-8">
           <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">
             About Us
