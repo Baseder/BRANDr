@@ -43,8 +43,8 @@ function Header() {
     >
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
         <Link href="/">
-          <a className="hover:opacity-80 transition-opacity" data-testid="link-logo">
-            <Logo />
+          <a className="font-display text-xl font-bold tracking-tight hover:opacity-80 transition-opacity" data-testid="link-logo">
+            Branderex
           </a>
         </Link>
         <div className="hidden md:flex items-center gap-8">
