@@ -120,7 +120,7 @@ function Hero() {
         >
           <motion.h1 
             variants={fadeInUp}
-            className="font-display text-[clamp(1.6rem,5.5vw,6rem)] font-black tracking-[-0.03em] leading-none text-white whitespace-nowrap"
+            className="font-display text-[clamp(1.6rem,5.5vw,6rem)] font-black tracking-[-0.03em] leading-none text-white whitespace-nowrap mt-16 md:mt-24"
             data-testid="text-hero-headline"
           >
             YOUR GENERAL GROWTH PARTNER
@@ -135,24 +135,16 @@ function Hero() {
             </Button>
           </motion.div>
 
-          <motion.div 
+          <motion.p 
             variants={fadeInUp}
-            className="max-w-4xl mx-auto mt-20 md:mt-28"
+            className="max-w-4xl mx-auto mt-20 md:mt-28 text-2xl md:text-3xl lg:text-4xl text-white/90 font-semibold leading-snug tracking-tight"
             data-testid="text-hero-subheadline"
           >
-            <p className="text-2xl md:text-3xl lg:text-4xl text-white/90 font-semibold leading-snug tracking-tight">
-              We are here to help you make the web part of your business
-            </p>
-            <p className="mt-4 text-3xl md:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight">
-              EXCELLENT
-            </p>
-            <p className="mt-3 text-xl md:text-2xl lg:text-3xl text-white/70 font-medium">
-              with{" "}
-              <a href="#solutions" className="text-[#8b0000] font-bold hover:underline transition-all" data-testid="link-hero-solutions">
-                Our Solutions
-              </a>
-            </p>
-          </motion.div>
+            We are here to help you make the web part of your business EXCELLENT with{" "}
+            <a href="#solutions" className="text-[#8b0000] font-bold hover:underline transition-all" data-testid="link-hero-solutions">
+              Our Solutions
+            </a>
+          </motion.p>
 
           <motion.div 
             variants={fadeInUp}
