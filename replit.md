@@ -5,16 +5,16 @@
 Branderex is a professional website for a digital agency founded in 2017 by Alex Brandon. The site showcases web solutions across three core pillars: Development, Hosting, and Marketing. Built with a dark aesthetic featuring black/dark gray backgrounds, off-white (#f8f7f5) alternating sections, and blood-red (#8b0000) accent color. Stats: founded 2017, 8+ years experience, 4,000+ projects, 16 team members.
 
 ## Recent Changes (March 2026)
-- Major hero redesign: "Your Web Partner on your growth" headline, single blood-red CTA, calligraphic quote
-- Services renamed to Solutions site-wide; Marketing card first with Popular badge
-- Created About page (/about) with founder story in zigzag layout + team section
-- Created Marketing page (/marketing) with detailed service descriptions and platform logos
-- Created Reviews page (/reviews) with 13 client screenshot images in masonry layout
-- Navigation reordered: About Us → Marketing → Solutions → Reviews → AI Systems → Articles & News → Contact
-- Alternating backgrounds: dark for hero/vision/contact, off-white (#f8f7f5) for solutions/guarantee/about/reviews
-- Color palette updated: blood-red (#8b0000) primary accent, removed blue (#3b82f6)
-- Dancing Script calligraphic font added for quotes
-- All stats corrected: 2017 founding, 8+ years, 4,000+ projects
+- All sections now inline on single scrollable main page: Hero → About → Marketing → Solutions → Reviews → Vision → Guarantee → Contact
+- Hero: "Your Web Partner on your growth" on one line (smaller text)
+- About section on main page: brief "Branderex — what we do and why" with founder photo + link to full /about page
+- Marketing section redesigned: dark blood-red bg (#1a0000), chaotic/organic layout with small rounded containers, less text
+- Reviews section inline on main page with masonry layout of 13 client screenshots
+- Nav links use anchor scrolling (#about, #marketing, #solutions, #reviews, #contact) for inline sections
+- Separate pages still exist for /about (full story), /marketing (detailed), /reviews (full gallery)
+- Blood-red (#8b0000) set as CSS --primary variable (replaces old blue)
+- Dancing Script calligraphic font for quotes
+- All stats consistent: 2017 founding, 8+ years, 4,000+ projects
 
 ## User Preferences
 
@@ -57,28 +57,33 @@ shared/           # Shared code between client/server
   schema.ts       # Zod schemas and TypeScript types
 ```
 
+### Main Page Section Order (scrollable)
+Hero → About Us → Marketing → Solutions → Reviews → Vision → Trust Bar → Guarantee → Contact → Footer
+
 ### Pages & Routes
-- `/` — Home (hero, solutions, vision, guarantee, contact)
-- `/about` — About Us (founder story, team info)
+- `/` — Home (all sections inline: hero, about, marketing, solutions, reviews, vision, guarantee, contact)
+- `/about` — About Us full page (founder story zigzag, team info)
 - `/marketing` — Marketing services detail page
-- `/reviews` — Client review screenshots
+- `/reviews` — Client review screenshots (full gallery)
 - `/guarantee` — Guarantee & promises
 - `/ai-systems` — AI Systems info
 - `/news` — Articles & News
 
 ### Design System
 - **Typography**: Inter (body), Space Grotesk (display headings), Dancing Script (calligraphic quotes)
-- **Color Palette**: Black/dark background, off-white (#f8f7f5) alternating sections, blood-red (#8b0000) accents, gray text hierarchy
-- **Alternating Backgrounds**: Dark (bg-background) for hero, vision, contact, marketing page; Off-white (#f8f7f5) for solutions, guarantee, about page, reviews page
-- **Spacing**: Generous padding (py-32 for sections)
-- **Border Radius**: Custom values (lg: 9px, md: 6px, sm: 3px) — sharp rectangular aesthetic
+- **Color Palette**: Black/dark background, off-white (#f8f7f5) alternating sections, blood-red (#8b0000) as --primary, gray text hierarchy
+- **Marketing Section**: Dark blood-red bg (#1a0000), organic chaotic layout, small rounded-2xl containers
+- **Alternating Backgrounds**: Dark for hero, marketing, vision, contact; Off-white (#f8f7f5) for about, solutions, reviews, guarantee
+- **Spacing**: Generous padding (py-24 to py-32 for sections)
+- **Border Radius**: Custom values (lg: 9px, md: 6px, sm: 3px) — sharp rectangular aesthetic; marketing cards use rounded-2xl
 - **Navigation Order**: About Us, Marketing, Solutions, Reviews, AI Systems, Articles & News, Contact
 
 ### Key Design Decisions
-- Blood-red (#8b0000) replaces blue as primary CTA/accent color
+- Blood-red (#8b0000) is the CSS --primary variable (replaces blue everywhere)
 - Purple accent used only for Marketing card in Solutions section
 - Single blood-red CTA button on hero ("Start a Project")
 - "Branderex" header text is larger (text-2xl md:text-3xl font-black) with "web solutions" subtitle
+- Nav/footer links use anchor scrolling for inline sections, Link for separate pages
 - WhatsApp link: https://wa.me/18482366764; email: marronic833@gmail.com
 - Favicon at /favicon.svg
 

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, Award, Clock, Handshake, Trophy, Star, Medal, Smartphone, Cpu, Video, Mail } from "lucide-react";
-import { SiWhatsapp } from "react-icons/si";
+import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, Award, Clock, Handshake, Trophy, Star, Medal, Smartphone, Cpu, Video, Mail, Sparkles, Target, BarChart3, Globe2, MessageCircle } from "lucide-react";
+import { SiWhatsapp, SiMeta, SiGoogleads, SiOpenai, SiGooglemaps } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -15,6 +15,21 @@ import { apiRequest } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
 import { Link } from "wouter";
 import { Badge } from "@/components/ui/badge";
+
+import review1 from "@assets/image_1772616295279.png";
+import review2 from "@assets/image_1772616320905.png";
+import review3 from "@assets/image_1772616333133.png";
+import review4 from "@assets/image_1772616556689.png";
+import review5 from "@assets/image_1772616617551.png";
+import review6 from "@assets/image_1772619350611.png";
+import review7 from "@assets/image_1772619943502.png";
+import review8 from "@assets/image_1772619972836.png";
+import review9 from "@assets/image_1772620010341.png";
+import review10 from "@assets/image_1772620050500.png";
+import review11 from "@assets/image_1772620097196.png";
+import review12 from "@assets/image_1772620121318.png";
+import review13 from "@assets/image_1772620176087.png";
+import founderPhoto from "@assets/image_1772621628301.png";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },
@@ -44,18 +59,18 @@ function Header() {
           <span className="text-xs text-muted-foreground font-medium tracking-wide hidden sm:block">web solutions</span>
         </Link>
         <div className="hidden lg:flex items-center gap-6">
-          <Link href="/about" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">
+          <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">
             About Us
-          </Link>
-          <Link href="/marketing" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-marketing">
+          </a>
+          <a href="#marketing" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-marketing">
             Marketing
-          </Link>
+          </a>
           <a href="#solutions" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-solutions">
             Solutions
           </a>
-          <Link href="/reviews" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-reviews">
+          <a href="#reviews" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-reviews">
             Reviews
-          </Link>
+          </a>
           <Link href="/ai-systems" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-ai-systems">
             AI Systems
           </Link>
@@ -110,19 +125,11 @@ function Hero() {
           
           <motion.h1 
             variants={fadeInUp}
-            className="font-display text-5xl sm:text-6xl md:text-7xl lg:text-9xl font-black tracking-tight leading-[1.05] text-white"
+            className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-black tracking-tight leading-[1.05] text-white"
             data-testid="text-hero-headline"
           >
-            Your Web Partner
+            Your Web Partner <span className="text-white/80 font-bold" data-testid="text-hero-subline">on your growth</span>
           </motion.h1>
-
-          <motion.p
-            variants={fadeInUp}
-            className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white/80 -mt-4"
-            data-testid="text-hero-subline"
-          >
-            on your growth
-          </motion.p>
           
           <motion.p 
             variants={fadeInUp}
@@ -822,18 +829,18 @@ function Footer() {
             <span className="text-muted-foreground text-sm">• Web Solutions Since 2017</span>
           </div>
           <div className="flex items-center gap-6">
-            <Link href="/about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               About Us
-            </Link>
-            <Link href="/marketing" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            </a>
+            <a href="#marketing" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Marketing
-            </Link>
+            </a>
             <a href="#solutions" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Solutions
             </a>
-            <Link href="/reviews" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+            <a href="#reviews" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Reviews
-            </Link>
+            </a>
             <a href="#contact" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
               Contact
             </a>
@@ -895,14 +902,244 @@ function SectionDivider() {
   );
 }
 
+const reviewImages = [
+  { src: review1, rotation: -2, scale: 1 },
+  { src: review2, rotation: 1.5, scale: 1.05 },
+  { src: review3, rotation: -1, scale: 0.95 },
+  { src: review4, rotation: 2.5, scale: 1 },
+  { src: review5, rotation: -1.5, scale: 1.05 },
+  { src: review6, rotation: 0.5, scale: 0.95 },
+  { src: review7, rotation: -2.5, scale: 1 },
+  { src: review8, rotation: 1, scale: 1.05 },
+  { src: review9, rotation: -0.5, scale: 0.95 },
+  { src: review10, rotation: 2, scale: 1 },
+  { src: review11, rotation: -1.8, scale: 1.05 },
+  { src: review12, rotation: 1.2, scale: 0.95 },
+  { src: review13, rotation: -0.8, scale: 1 },
+];
+
+function AboutSection() {
+  return (
+    <section id="about" className="py-24 md:py-32 bg-[#f8f7f5] text-gray-900">
+      <div className="max-w-5xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.6 }}
+          className="grid md:grid-cols-2 gap-12 items-center"
+        >
+          <div className="space-y-6" data-testid="text-about-section">
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-gray-900" data-testid="text-about-title">
+              Branderex
+            </h2>
+            <p className="text-xl md:text-2xl font-semibold text-gray-500 tracking-tight" data-testid="text-about-subtitle">
+              what we do and why
+            </p>
+            <p className="text-gray-600 leading-relaxed text-lg">
+              Founded in 2017 by Alex Brandon, Branderex started as a small marketing agency with one clear goal — helping business owners build effective web presence. Today, with 16 full-time professionals and over 4,000 projects delivered, we provide comprehensive web solutions: development, hosting, marketing, and AI systems.
+            </p>
+            <p className="text-gray-500 leading-relaxed">
+              We believe the web part of your business should work for you — attracting clients, building trust, and driving real growth. That's what we do, every single day.
+            </p>
+            <Button variant="outline" className="border-gray-300 text-gray-700 hover:bg-gray-100" asChild data-testid="button-about-more">
+              <Link href="/about">
+                Read Our Full Story
+                <ArrowRight className="ml-2 w-4 h-4" />
+              </Link>
+            </Button>
+          </div>
+          <div className="flex justify-center">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="relative"
+            >
+              <img
+                src={founderPhoto}
+                alt="Alex Brandon, Founder of Branderex"
+                className="w-64 md:w-72 rounded-xl object-cover aspect-[3/4]"
+                data-testid="img-founder-home"
+              />
+              <p className="mt-3 text-sm text-gray-500 text-center font-medium">
+                Alex Brandon, Founder
+              </p>
+            </motion.div>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+const marketingServices = [
+  { icon: Sparkles, title: "Ad Content Creation", desc: "AI-powered ad creatives that capture attention" },
+  { icon: Target, title: "Meta Campaigns", desc: "Finding the right audience fingerprint" },
+  { icon: BarChart3, title: "A/B Testing", desc: "Optimizing for maximum conversions" },
+  { icon: Globe2, title: "Multi-Platform Ads", desc: "Facebook & Google Ads combined" },
+  { icon: MessageCircle, title: "Free Consultation", desc: "Tailored strategy for your goals" },
+];
+
+const marketingPlatforms = [
+  { icon: SiMeta, name: "Meta" },
+  { icon: SiGoogleads, name: "Google Ads" },
+  { icon: SiOpenai, name: "ChatGPT" },
+  { icon: SiGooglemaps, name: "Google Maps" },
+];
+
+function MarketingSection() {
+  return (
+    <section id="marketing" className="py-24 md:py-32 bg-[#1a0000]">
+      <div className="max-w-6xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.6 }}
+          className="mb-16"
+        >
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-white mb-4" data-testid="text-marketing-section-title">
+            Our Marketing — <span className="text-[#8b0000]">Your Growth</span>
+          </h2>
+          <p className="text-lg text-white/50 max-w-2xl leading-relaxed">
+            The Branderex marketing program, personally developed with one goal — your success.
+          </p>
+        </motion.div>
+
+        <div className="relative">
+          <div className="flex flex-wrap gap-4 md:gap-5 justify-start" data-testid="marketing-services-grid">
+            {marketingServices.map((service, index) => (
+              <motion.div
+                key={service.title}
+                initial={{ opacity: 0, y: 20, rotate: 0 }}
+                whileInView={{ opacity: 1, y: 0, rotate: index % 2 === 0 ? -1 : 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.08 }}
+                className={`${index === 0 ? 'w-full sm:w-auto sm:flex-1 sm:max-w-[280px]' : index === 4 ? 'w-full sm:w-auto sm:flex-1 sm:max-w-[260px]' : 'w-auto flex-shrink-0'}`}
+                style={{ marginTop: index === 1 ? '20px' : index === 3 ? '10px' : '0' }}
+              >
+                <div
+                  className="bg-white/5 border border-white/10 rounded-2xl px-5 py-4 backdrop-blur-sm"
+                  data-testid={`card-marketing-inline-${index}`}
+                >
+                  <div className="flex items-center gap-3 mb-2">
+                    <div className="w-8 h-8 bg-[#8b0000]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <service.icon className="w-4 h-4 text-[#8b0000]" />
+                    </div>
+                    <h3 className="font-display text-sm font-semibold text-white" data-testid={`text-marketing-inline-title-${index}`}>
+                      {service.title}
+                    </h3>
+                    {index === 4 && (
+                      <Badge className="bg-[#8b0000]/30 text-[#ff6666] text-[10px] border-0 px-2 py-0" data-testid="badge-free-inline">Free</Badge>
+                    )}
+                  </div>
+                  <p className="text-white/40 text-xs leading-relaxed pl-11">{service.desc}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className="mt-14 flex flex-wrap items-center gap-6 md:gap-10"
+        >
+          {marketingPlatforms.map((platform, index) => (
+            <div key={platform.name} className="flex items-center gap-2" data-testid={`platform-inline-${index}`}>
+              <platform.icon className="w-5 h-5 text-white/30" />
+              <span className="text-xs text-white/30 font-medium">{platform.name}</span>
+            </div>
+          ))}
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.4 }}
+          className="mt-10 flex flex-wrap gap-4"
+        >
+          <Button className="bg-[#8b0000] hover:bg-[#6d0000] border-[#8b0000] text-white" asChild data-testid="button-marketing-start-inline">
+            <a href="#contact">
+              Start a Project
+              <ArrowRight className="ml-2 w-4 h-4" />
+            </a>
+          </Button>
+          <Button variant="outline" className="border-white/20 text-white/60 hover:text-white hover:bg-white/5" asChild data-testid="button-marketing-learn-more">
+            <Link href="/marketing">
+              Learn More
+            </Link>
+          </Button>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
+function ReviewsSection() {
+  return (
+    <section id="reviews" className="py-24 md:py-32 bg-[#f8f7f5]">
+      <div className="max-w-6xl mx-auto px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-white border border-gray-200 text-sm text-gray-500 font-medium mb-6" data-testid="badge-reviews-inline">
+            <Star className="w-4 h-4 text-[#8b0000]" />
+            Client Reviews
+          </div>
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-gray-900" data-testid="text-reviews-section-title">
+            What Our Clients Say
+          </h2>
+        </motion.div>
+
+        <div className="columns-1 sm:columns-2 lg:columns-3 gap-5 space-y-5">
+          {reviewImages.map((review, index) => (
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 40, rotate: 0 }}
+              whileInView={{ opacity: 1, y: 0, rotate: review.rotation }}
+              viewport={{ once: true, amount: 0.1 }}
+              transition={{ duration: 0.5, delay: index * 0.05, ease: [0.22, 1, 0.36, 1] }}
+              className="break-inside-avoid"
+              style={{ transform: `scale(${review.scale})` }}
+            >
+              <div className="bg-white border border-gray-200 rounded-md p-2 shadow-sm" data-testid={`card-review-inline-${index}`}>
+                <img
+                  src={review.src}
+                  alt={`Client review ${index + 1}`}
+                  className="w-full h-auto rounded-sm"
+                  loading="lazy"
+                  data-testid={`img-review-inline-${index}`}
+                />
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function Home() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Header />
       <main>
         <Hero />
+        <AboutSection />
+        <MarketingSection />
         <Solutions />
         <SectionDivider />
+        <ReviewsSection />
         <Vision />
         <TrustBar />
         <GuaranteeSection />
