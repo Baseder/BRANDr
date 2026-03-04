@@ -8,6 +8,9 @@ import Home from "@/pages/home";
 import Guarantee from "@/pages/guarantee";
 import AiSystems from "@/pages/ai-systems";
 import NewsPage from "@/pages/news";
+import ReviewsPage from "@/pages/reviews";
+import MarketingPage from "@/pages/marketing";
+import AboutPage from "@/pages/about";
 import { ChatWidget } from "@/components/chat-widget";
 
 function Router() {
@@ -17,6 +20,9 @@ function Router() {
       <Route path="/guarantee" component={Guarantee} />
       <Route path="/ai-systems" component={AiSystems} />
       <Route path="/news" component={NewsPage} />
+      <Route path="/reviews" component={ReviewsPage} />
+      <Route path="/marketing" component={MarketingPage} />
+      <Route path="/about" component={AboutPage} />
       <Route component={NotFound} />
     </Switch>
   );

@@ -62,7 +62,7 @@ export default function Guarantee() {
               <span className="text-primary">Guarantee</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Since 2014, we've built our reputation on one simple principle: 
+              Since 2017, we've built our reputation on one simple principle: 
               <span className="text-foreground font-semibold"> we work until you're satisfied</span>.
             </p>
           </motion.div>
@@ -141,7 +141,7 @@ export default function Guarantee() {
               </div>
               <div className="flex items-center gap-3">
                 <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0" />
-                <span className="text-muted-foreground">10+ years of proven excellence since 2014</span>
+                <span className="text-muted-foreground">8+ years of proven excellence since 2017</span>
               </div>
             </div>
             <Button size="lg" asChild data-testid="button-start-project">
@@ -155,7 +155,7 @@ export default function Guarantee() {
 
       <footer className="border-t border-border py-8">
         <div className="max-w-7xl mx-auto px-6 text-center text-sm text-muted-foreground">
-          <span className="font-display font-bold text-foreground">Branderex.com</span> • Powering Digital Excellence Since 2014
+          <span className="font-display font-bold text-foreground">Branderex.com</span> • Web Solutions Since 2017
         </div>
       </footer>
     </div>
