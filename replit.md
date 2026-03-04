@@ -6,9 +6,10 @@ Branderex is a professional website for a digital agency founded in 2017 by Alex
 
 ## Recent Changes (March 2026)
 - All sections now inline on single scrollable main page: Hero → About → Marketing → Solutions → Reviews → Vision → Guarantee → Contact
-- Hero: "Your Web Partner on your growth" on one line (smaller text)
-- About section on main page: brief "Branderex — what we do and why" with founder photo + link to full /about page
-- Marketing section redesigned: dark blood-red bg (#1a0000), chaotic/organic layout with small rounded containers, less text
+- Hero: "YOUR GENERAL GROWTH PARTNER" large headline, bigger EXCELLENT subtext, centered CTA, subtle "Since 2017" text
+- Header: "Branderex" stacked with "WEB SOLUTIONS" in small caps below (text-3xl md:text-4xl font-black)
+- About section on main page: "Branderex / What We do and Why" with founder photo, highlights marketing/developing services, Alex Brandon attribution
+- Marketing section redesigned: dark blood-red bg (#1a0000), organic layout, 7-step growth plan column, free consultation clickable card with "GET" badge, platform logos (Meta, Google Ads, Sora, Google Maps, Twilio, HighLevel), "See the Reviews" button, latest reviews preview
 - Reviews section inline on main page with masonry layout of 13 client screenshots
 - Nav links use anchor scrolling (#about, #marketing, #solutions, #reviews, #contact) for inline sections
 - Separate pages still exist for /about (full story), /marketing (detailed), /reviews (full gallery)
@@ -72,7 +73,7 @@ Hero → About Us → Marketing → Solutions → Reviews → Vision → Trust B
 ### Design System
 - **Typography**: Inter (body), Space Grotesk (display headings), Dancing Script (calligraphic quotes)
 - **Color Palette**: Black/dark background, off-white (#f8f7f5) alternating sections, blood-red (#8b0000) as --primary, gray text hierarchy
-- **Marketing Section**: Dark blood-red bg (#1a0000), organic chaotic layout, small rounded-2xl containers
+- **Marketing Section**: Dark blood-red bg (#1a0000), organic chaotic layout, rounded-2xl containers, 7-step growth plan, free consultation card, platform logos, latest reviews preview
 - **Alternating Backgrounds**: Dark for hero, marketing, vision, contact; Off-white (#f8f7f5) for about, solutions, reviews, guarantee
 - **Spacing**: Generous padding (py-24 to py-32 for sections)
 - **Border Radius**: Custom values (lg: 9px, md: 6px, sm: 3px) — sharp rectangular aesthetic; marketing cards use rounded-2xl
@@ -82,7 +83,10 @@ Hero → About Us → Marketing → Solutions → Reviews → Vision → Trust B
 - Blood-red (#8b0000) is the CSS --primary variable (replaces blue everywhere)
 - Purple accent used only for Marketing card in Solutions section
 - Single blood-red CTA button on hero ("Start a Project")
-- "Branderex" header text is larger (text-2xl md:text-3xl font-black) with "web solutions" subtitle
+- "Branderex" header stacked two-line: large text + "WEB SOLUTIONS" small caps below
+- Hero headline: "YOUR GENERAL GROWTH PARTNER" (all caps, large), EXCELLENT text bigger
+- Marketing section includes: growth plan (7 steps), free consultation with "GET" badge, platform logos (Meta, Google Ads, Sora, Google Maps, Twilio, HighLevel), "See the Reviews" rounded button, latest reviews inline
+- About section subtitle: "What We do and Why" (capital W, d, W)
 - Nav/footer links use anchor scrolling for inline sections, Link for separate pages
 - WhatsApp link: https://wa.me/18482366764; email: marronic833@gmail.com
 - Favicon at /favicon.svg
@@ -99,7 +103,7 @@ Hero → About Us → Marketing → Solutions → Reviews → Vision → Trust B
 - Resend (email integration, installed)
 
 ### Key NPM Packages
-- **UI**: @radix-ui/* primitives, class-variance-authority, lucide-react icons, react-icons (platform logos)
+- **UI**: @radix-ui/* primitives, class-variance-authority, lucide-react icons, react-icons (platform logos including SiTwilio)
 - **Data**: @tanstack/react-query, drizzle-orm, zod
 - **Forms**: react-hook-form, @hookform/resolvers
 - **Animation**: framer-motion

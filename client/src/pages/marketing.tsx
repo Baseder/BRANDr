@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle2, Zap, Target, BarChart3, Layers, Globe2, Sparkles, MessageCircle } from "lucide-react";
-import { SiMeta, SiGoogleads, SiOpenai, SiGooglemaps } from "react-icons/si";
+import { ArrowRight, CheckCircle2, Zap, Target, BarChart3, Layers, Globe2, Sparkles, MessageCircle, TrendingUp, Star } from "lucide-react";
+import { SiMeta, SiGoogleads, SiOpenai, SiGooglemaps, SiTwilio } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Link } from "wouter";
@@ -51,8 +51,20 @@ const services = [
 const platforms = [
   { icon: SiMeta, name: "Meta" },
   { icon: SiGoogleads, name: "Google Ads" },
-  { icon: SiOpenai, name: "ChatGPT" },
+  { icon: SiOpenai, name: "Sora" },
   { icon: SiGooglemaps, name: "Google Maps" },
+  { icon: SiTwilio, name: "Twilio" },
+  { icon: TrendingUp, name: "HighLevel" },
+];
+
+const growthPlanSteps = [
+  "Goals clarification",
+  "Personal growth analysis for your business",
+  "Ads creation",
+  "Ad campaigns development",
+  "Testing different ad types to choose the most effective one",
+  "Running and managing the campaigns",
+  "Meeting with you to confirm we are moving in the right direction",
 ];
 
 export default function MarketingPage() {
@@ -171,6 +183,49 @@ export default function MarketingPage() {
                 </Card>
               </motion.div>
             ))}
+          </motion.div>
+        </div>
+      </section>
+
+      <section className="py-20 md:py-32">
+        <div className="max-w-7xl mx-auto px-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.6 }}
+          >
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight mb-10" data-testid="text-plan-title">
+              Let's plan your growth:
+            </h2>
+
+            <div className="flex flex-col gap-3 max-w-lg">
+              {growthPlanSteps.map((step, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: index * 0.06 }}
+                >
+                  <div className="bg-card border border-border rounded-2xl px-5 py-3 flex items-center gap-4" data-testid={`plan-step-${index}`}>
+                    <span className="text-primary font-bold text-sm flex-shrink-0">{index + 1}.</span>
+                    <span className="text-muted-foreground text-sm">{step}</span>
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+
+            <motion.p
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.5 }}
+              className="mt-10 text-muted-foreground text-base md:text-lg leading-relaxed max-w-xl"
+              data-testid="text-plan-description"
+            >
+              Developing the most effective campaigns to show your offer exactly to your target audience and to convert it to sales.
+            </motion.p>
           </motion.div>
         </div>
       </section>

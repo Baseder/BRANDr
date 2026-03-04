@@ -31,7 +31,7 @@ export default function AboutPage() {
             className="font-display text-2xl sm:text-3xl md:text-4xl font-semibold text-gray-500 tracking-tight"
             data-testid="text-about-page-subtitle"
           >
-            our story
+            What We do and Why
           </motion.p>
         </div>
       </section>

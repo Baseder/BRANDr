@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Code2, Server, Megaphone, ArrowRight, CheckCircle2, Zap, Shield, TrendingUp, Award, Clock, Handshake, Trophy, Star, Medal, Smartphone, Cpu, Video, Mail, Sparkles, Target, BarChart3, Globe2, MessageCircle } from "lucide-react";
-import { SiWhatsapp, SiMeta, SiGoogleads, SiOpenai, SiGooglemaps } from "react-icons/si";
+import { SiWhatsapp, SiMeta, SiGoogleads, SiOpenai, SiGooglemaps, SiTwilio } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -54,9 +54,9 @@ function Header() {
       className="fixed top-0 left-0 right-0 z-50 border-b border-border/40 bg-background/80 backdrop-blur-xl"
     >
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
-        <Link href="/" className="hover:opacity-80 transition-opacity flex items-center gap-2" data-testid="link-logo">
-          <span className="font-display text-2xl md:text-3xl font-black tracking-tight">Branderex</span>
-          <span className="text-xs text-muted-foreground font-medium tracking-wide hidden sm:block">web solutions</span>
+        <Link href="/" className="hover:opacity-80 transition-opacity flex flex-col leading-none" data-testid="link-logo">
+          <span className="font-display text-3xl md:text-4xl font-black tracking-tight text-foreground">Branderex</span>
+          <span className="text-[10px] md:text-xs text-white/70 font-bold tracking-[0.25em] uppercase">WEB SOLUTIONS</span>
         </Link>
         <div className="hidden lg:flex items-center gap-6">
           <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">
@@ -116,28 +116,23 @@ function Hero() {
           initial="initial"
           animate="animate"
           variants={stagger}
-          className="space-y-10"
+          className="flex flex-col items-center gap-8"
         >
-          <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-sm bg-card/80 backdrop-blur-md border border-border text-sm text-muted-foreground font-medium" data-testid="badge-established">
-            <Zap className="w-4 h-4 text-[#8b0000]" />
-            Powering Digital Excellence Since 2017
-          </motion.div>
-          
           <motion.h1 
             variants={fadeInUp}
-            className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-black tracking-tight leading-[1.05] text-white"
+            className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-black tracking-tight leading-[1.05] text-white"
             data-testid="text-hero-headline"
           >
-            Your Web Partner <span className="text-white/80 font-bold" data-testid="text-hero-subline">on your growth</span>
+            YOUR GENERAL<br />GROWTH PARTNER
           </motion.h1>
           
           <motion.p 
             variants={fadeInUp}
-            className="max-w-2xl mx-auto text-lg md:text-xl text-foreground/90 font-medium leading-relaxed mt-12"
+            className="max-w-3xl mx-auto text-xl md:text-2xl lg:text-3xl text-white/90 font-medium leading-relaxed"
             data-testid="text-hero-subheadline"
           >
             We are here to help you make the web part of your business{" "}
-            <span className="font-black text-white text-xl md:text-2xl">EXCELLENT</span>
+            <span className="font-black text-white text-2xl md:text-3xl lg:text-4xl">EXCELLENT</span>
             {" "}with{" "}
             <a href="#solutions" className="text-[#8b0000] font-bold hover:underline transition-all" data-testid="link-hero-solutions">
               Our Solutions
@@ -146,7 +141,7 @@ function Hero() {
 
           <motion.div 
             variants={fadeInUp}
-            className="max-w-xl mx-auto mt-16"
+            className="max-w-xl mx-auto"
           >
             <blockquote className="text-lg md:text-xl text-muted-foreground italic" data-testid="text-hero-quote">
               <span className="text-foreground/90">"The </span>
@@ -160,13 +155,19 @@ function Hero() {
             </blockquote>
           </motion.div>
           
-          <motion.div variants={fadeInUp} className="flex justify-center mt-12">
+          <motion.div variants={fadeInUp} className="flex justify-center">
             <Button size="lg" className="min-w-[200px] px-8 py-6 text-lg font-bold bg-[#8b0000] hover:bg-[#a50000] border-[#8b0000] text-white" asChild data-testid="button-hero-start">
               <a href="#contact">
                 Start a Project
                 <ArrowRight className="ml-2 w-5 h-5" />
               </a>
             </Button>
+          </motion.div>
+
+          <motion.div variants={fadeInUp} className="mt-4">
+            <span className="text-xs text-muted-foreground/50 font-medium" data-testid="badge-established">
+              Powering Digital Excellence Since 2017
+            </span>
           </motion.div>
         </motion.div>
       </div>
@@ -934,13 +935,19 @@ function AboutSection() {
               Branderex
             </h2>
             <p className="text-xl md:text-2xl font-semibold text-gray-500 tracking-tight" data-testid="text-about-subtitle">
-              what we do and why
+              What We do and Why
             </p>
-            <p className="text-gray-600 leading-relaxed text-lg">
-              Founded in 2017 by Alex Brandon, Branderex started as a small marketing agency with one clear goal — helping business owners build effective web presence. Today, with 16 full-time professionals and over 4,000 projects delivered, we provide comprehensive web solutions: development, hosting, marketing, and AI systems.
+            <p className="text-gray-700 leading-relaxed text-lg">
+              We help business owners achieve the results they deserve — without the noise. From building and fully managing your <span className="font-bold text-gray-900">marketing</span> strategy to crafting simple, professional <span className="font-bold text-gray-900">design solutions</span> and <span className="font-bold text-gray-900">developing</span> new ways to make your business work smarter — we handle it all, with full transparency and real-time tracking so you stay in control.
             </p>
-            <p className="text-gray-500 leading-relaxed">
+            <p className="text-gray-600 leading-relaxed">
               We believe the web part of your business should work for you — attracting clients, building trust, and driving real growth. That's what we do, every single day.
+            </p>
+            <p className="text-gray-500 leading-relaxed text-sm italic">
+              — Alex Brandon, Branderex Founder
+            </p>
+            <p className="text-gray-400 text-sm">
+              Founded in 2017 · 8+ years of excellence · 16 professionals · 4,000+ projects delivered
             </p>
             <Button variant="outline" className="border-gray-300 text-gray-700 hover:bg-gray-100" asChild data-testid="button-about-more">
               <Link href="/about">
@@ -979,14 +986,25 @@ const marketingServices = [
   { icon: Target, title: "Meta Campaigns", desc: "Finding the right audience fingerprint" },
   { icon: BarChart3, title: "A/B Testing", desc: "Optimizing for maximum conversions" },
   { icon: Globe2, title: "Multi-Platform Ads", desc: "Facebook & Google Ads combined" },
-  { icon: MessageCircle, title: "Free Consultation", desc: "Tailored strategy for your goals" },
+];
+
+const growthPlanSteps = [
+  "Goals clarification",
+  "Personal growth analysis for your business",
+  "Ads creation",
+  "Ad campaigns development",
+  "Testing different ad types to choose the most effective one",
+  "Running and managing the campaigns",
+  "Meeting with you to confirm we are moving in the right direction",
 ];
 
 const marketingPlatforms = [
   { icon: SiMeta, name: "Meta" },
   { icon: SiGoogleads, name: "Google Ads" },
-  { icon: SiOpenai, name: "ChatGPT" },
+  { icon: SiOpenai, name: "Sora" },
   { icon: SiGooglemaps, name: "Google Maps" },
+  { icon: SiTwilio, name: "Twilio" },
+  { icon: TrendingUp, name: "HighLevel" },
 ];
 
 function MarketingSection() {
@@ -1001,9 +1019,9 @@ function MarketingSection() {
           className="mb-16"
         >
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-white mb-4" data-testid="text-marketing-section-title">
-            Our Marketing — <span className="text-[#8b0000]">Your Growth</span>
+            Our Marketing — <span className="text-[#cc3333]">Your Growth</span>
           </h2>
-          <p className="text-lg text-white/50 max-w-2xl leading-relaxed">
+          <p className="text-lg text-white/60 max-w-2xl leading-relaxed">
             The Branderex marketing program, personally developed with one goal — your success.
           </p>
         </motion.div>
@@ -1017,42 +1035,118 @@ function MarketingSection() {
                 whileInView={{ opacity: 1, y: 0, rotate: index % 2 === 0 ? -1 : 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.08 }}
-                className={`${index === 0 ? 'w-full sm:w-auto sm:flex-1 sm:max-w-[280px]' : index === 4 ? 'w-full sm:w-auto sm:flex-1 sm:max-w-[260px]' : 'w-auto flex-shrink-0'}`}
+                className={`${index === 0 ? 'w-full sm:w-auto sm:flex-1 sm:max-w-[280px]' : 'w-auto flex-shrink-0'}`}
                 style={{ marginTop: index === 1 ? '20px' : index === 3 ? '10px' : '0' }}
               >
                 <div
-                  className="bg-white/5 border border-white/10 rounded-2xl px-5 py-4 backdrop-blur-sm"
+                  className="bg-white/8 border border-white/15 rounded-2xl px-5 py-4 backdrop-blur-sm"
                   data-testid={`card-marketing-inline-${index}`}
                 >
                   <div className="flex items-center gap-3 mb-2">
-                    <div className="w-8 h-8 bg-[#8b0000]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-                      <service.icon className="w-4 h-4 text-[#8b0000]" />
+                    <div className="w-8 h-8 bg-[#cc3333]/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <service.icon className="w-4 h-4 text-[#cc3333]" />
                     </div>
                     <h3 className="font-display text-sm font-semibold text-white" data-testid={`text-marketing-inline-title-${index}`}>
                       {service.title}
                     </h3>
-                    {index === 4 && (
-                      <Badge className="bg-[#8b0000]/30 text-[#ff6666] text-[10px] border-0 px-2 py-0" data-testid="badge-free-inline">Free</Badge>
-                    )}
                   </div>
-                  <p className="text-white/40 text-xs leading-relaxed pl-11">{service.desc}</p>
+                  <p className="text-white/50 text-xs leading-relaxed pl-11">{service.desc}</p>
+                </div>
+              </motion.div>
+            ))}
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0, rotate: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.35 }}
+              className="w-full sm:w-auto sm:flex-1 sm:max-w-[260px]"
+            >
+              <a href="#contact" className="block" data-testid="card-marketing-inline-4">
+                <div className="bg-[#8b0000]/40 border border-[#cc3333]/30 rounded-2xl px-5 py-4 backdrop-blur-sm cursor-pointer hover:bg-[#8b0000]/60 transition-colors">
+                  <div className="flex items-center gap-3 mb-2">
+                    <div className="w-8 h-8 bg-[#cc3333]/30 rounded-xl flex items-center justify-center flex-shrink-0">
+                      <MessageCircle className="w-4 h-4 text-[#ff6666]" />
+                    </div>
+                    <h3 className="font-display text-sm font-semibold text-[#ff8888]">
+                      Free Consultation
+                    </h3>
+                    <span className="bg-[#8b0000] text-white text-[10px] font-bold px-2 py-0.5 rounded-lg" data-testid="badge-free-inline">GET</span>
+                  </div>
+                  <p className="text-white/50 text-xs leading-relaxed pl-11">Tailored strategy for your goals</p>
+                </div>
+              </a>
+            </motion.div>
+          </div>
+        </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          className="mt-20"
+        >
+          <h3 className="font-display text-2xl md:text-3xl lg:text-4xl font-black text-white mb-10" data-testid="text-plan-title">
+            Let's plan your growth:
+          </h3>
+
+          <div className="flex flex-col gap-3 max-w-lg">
+            {growthPlanSteps.map((step, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, x: -20 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: index * 0.06 }}
+              >
+                <div className="bg-white/8 border border-white/15 rounded-2xl px-5 py-3 flex items-center gap-4" data-testid={`plan-step-${index}`}>
+                  <span className="text-[#cc3333] font-bold text-sm flex-shrink-0">{index + 1}.</span>
+                  <span className="text-white/80 text-sm">{step}</span>
                 </div>
               </motion.div>
             ))}
           </div>
-        </div>
+
+          <motion.p
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.5 }}
+            className="mt-10 text-white/60 text-base md:text-lg leading-relaxed max-w-xl"
+            data-testid="text-plan-description"
+          >
+            Developing the most effective campaigns to show your offer exactly to your target audience and to convert it to sales.
+          </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.6 }}
+            className="mt-8"
+          >
+            <a href="#contact" data-testid="button-plan-consultation">
+              <div className="inline-flex items-center gap-3 bg-[#8b0000]/40 border border-[#cc3333]/30 rounded-2xl px-6 py-4 cursor-pointer hover:bg-[#8b0000]/60 transition-colors">
+                <MessageCircle className="w-5 h-5 text-[#ff6666]" />
+                <span className="text-white font-semibold text-sm">Get the Free Consultation</span>
+                <ArrowRight className="w-4 h-4 text-[#ff6666]" />
+              </div>
+            </a>
+          </motion.div>
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-14 flex flex-wrap items-center gap-6 md:gap-10"
+          className="mt-16 flex flex-wrap items-center gap-8 md:gap-12"
         >
           {marketingPlatforms.map((platform, index) => (
-            <div key={platform.name} className="flex items-center gap-2" data-testid={`platform-inline-${index}`}>
-              <platform.icon className="w-5 h-5 text-white/30" />
-              <span className="text-xs text-white/30 font-medium">{platform.name}</span>
+            <div key={platform.name} className="flex items-center gap-3" data-testid={`platform-inline-${index}`}>
+              <platform.icon className="w-7 h-7 text-white/40" />
+              <span className="text-sm text-white/40 font-medium">{platform.name}</span>
             </div>
           ))}
         </motion.div>
@@ -1062,7 +1156,7 @@ function MarketingSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.4 }}
-          className="mt-10 flex flex-wrap gap-4"
+          className="mt-12 flex flex-wrap gap-4"
         >
           <Button className="bg-[#8b0000] hover:bg-[#6d0000] border-[#8b0000] text-white" asChild data-testid="button-marketing-start-inline">
             <a href="#contact">
@@ -1075,6 +1169,38 @@ function MarketingSection() {
               Learn More
             </Link>
           </Button>
+          <a href="#reviews" data-testid="button-see-reviews">
+            <div className="inline-flex items-center gap-2 bg-white/8 border border-white/15 rounded-2xl px-5 py-2 cursor-pointer hover:bg-white/15 transition-colors">
+              <Star className="w-4 h-4 text-[#cc3333]" />
+              <span className="text-white/60 text-sm font-medium">See the Reviews</span>
+            </div>
+          </a>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className="mt-16"
+        >
+          <h4 className="text-white/40 text-xs uppercase tracking-widest font-bold mb-5">Latest Reviews</h4>
+          <div className="flex flex-wrap gap-4">
+            {[reviewImages[0], reviewImages[1], reviewImages[2]].map((review, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0, rotate: review.rotation }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                className="w-full sm:w-auto sm:flex-1 sm:max-w-[200px]"
+              >
+                <div className="bg-white/8 border border-white/15 rounded-2xl p-2" data-testid={`marketing-review-${index}`}>
+                  <img src={review.src} alt={`Review ${index + 1}`} className="w-full h-auto rounded-xl" loading="lazy" />
+                </div>
+              </motion.div>
+            ))}
+          </div>
         </motion.div>
       </div>
     </section>
