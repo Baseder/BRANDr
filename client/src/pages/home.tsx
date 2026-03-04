@@ -120,7 +120,7 @@ function Hero() {
         >
           <motion.h1 
             variants={fadeInUp}
-            className="font-display text-[clamp(1.6rem,5.5vw,6rem)] font-black tracking-[-0.03em] leading-none text-white whitespace-nowrap mt-16 md:mt-24"
+            className="font-display text-[clamp(1.6rem,5.5vw,6rem)] font-extrabold tracking-[0.08em] leading-none text-white whitespace-nowrap mt-16 md:mt-24 uppercase"
             data-testid="text-hero-headline"
           >
             YOUR GENERAL GROWTH PARTNER
