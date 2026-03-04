@@ -54,9 +54,9 @@ function Header() {
       className="fixed top-0 left-0 right-0 z-50 border-b border-border/40 bg-background/80 backdrop-blur-xl"
     >
       <nav className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
-        <Link href="/" className="hover:opacity-80 transition-opacity flex flex-col leading-none" data-testid="link-logo">
+        <Link href="/" className="hover:opacity-80 transition-opacity inline-flex flex-col leading-none" data-testid="link-logo">
           <span className="font-display text-3xl md:text-4xl font-black tracking-tight text-foreground">Branderex</span>
-          <span className="text-[10px] md:text-xs text-white/70 font-bold tracking-[0.25em] uppercase">WEB SOLUTIONS</span>
+          <span className="text-[9px] md:text-[11px] text-white/50 font-medium tracking-[0.35em] uppercase font-display self-end">web solutions</span>
         </Link>
         <div className="hidden lg:flex items-center gap-6">
           <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">
@@ -116,23 +116,32 @@ function Hero() {
           initial="initial"
           animate="animate"
           variants={stagger}
-          className="flex flex-col items-center gap-8"
+          className="flex flex-col items-center"
         >
           <motion.h1 
             variants={fadeInUp}
-            className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-black tracking-tight leading-[1.05] text-white"
+            className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-7xl xl:text-8xl font-black tracking-tight leading-[1.05] text-white whitespace-nowrap"
             data-testid="text-hero-headline"
           >
-            YOUR GENERAL<br />GROWTH PARTNER
+            YOUR GENERAL GROWTH PARTNER
           </motion.h1>
           
+          <motion.div variants={fadeInUp} className="flex justify-center mt-14 md:mt-20">
+            <Button size="lg" className="min-w-[220px] px-10 py-7 text-lg font-bold bg-[#8b0000] hover:bg-[#a50000] border-[#8b0000] text-white" asChild data-testid="button-hero-start">
+              <a href="#contact">
+                Start a Project
+                <ArrowRight className="ml-2 w-5 h-5" />
+              </a>
+            </Button>
+          </motion.div>
+
           <motion.p 
             variants={fadeInUp}
-            className="max-w-3xl mx-auto text-xl md:text-2xl lg:text-3xl text-white/90 font-medium leading-relaxed"
+            className="max-w-3xl mx-auto text-lg md:text-xl lg:text-2xl text-white/80 font-medium leading-relaxed mt-14 md:mt-20"
             data-testid="text-hero-subheadline"
           >
             We are here to help you make the web part of your business{" "}
-            <span className="font-black text-white text-2xl md:text-3xl lg:text-4xl">EXCELLENT</span>
+            <span className="font-black text-white text-xl md:text-2xl lg:text-3xl">EXCELLENT</span>
             {" "}with{" "}
             <a href="#solutions" className="text-[#8b0000] font-bold hover:underline transition-all" data-testid="link-hero-solutions">
               Our Solutions
@@ -141,7 +150,7 @@ function Hero() {
 
           <motion.div 
             variants={fadeInUp}
-            className="max-w-xl mx-auto"
+            className="max-w-xl mx-auto mt-10"
           >
             <blockquote className="text-lg md:text-xl text-muted-foreground italic" data-testid="text-hero-quote">
               <span className="text-foreground/90">"The </span>
@@ -154,17 +163,8 @@ function Hero() {
               </footer>
             </blockquote>
           </motion.div>
-          
-          <motion.div variants={fadeInUp} className="flex justify-center">
-            <Button size="lg" className="min-w-[200px] px-8 py-6 text-lg font-bold bg-[#8b0000] hover:bg-[#a50000] border-[#8b0000] text-white" asChild data-testid="button-hero-start">
-              <a href="#contact">
-                Start a Project
-                <ArrowRight className="ml-2 w-5 h-5" />
-              </a>
-            </Button>
-          </motion.div>
 
-          <motion.div variants={fadeInUp} className="mt-4">
+          <motion.div variants={fadeInUp} className="mt-8">
             <span className="text-xs text-muted-foreground/50 font-medium" data-testid="badge-established">
               Powering Digital Excellence Since 2017
             </span>
